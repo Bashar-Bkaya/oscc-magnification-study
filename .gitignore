@@ -9,6 +9,7 @@ data/quarantine_duplicates/
 *.tiff
 
 # Trained Model Weights
+outputs/models/
 *.pth
 *.pt
 *.h5
