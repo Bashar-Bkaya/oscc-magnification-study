@@ -33,28 +33,35 @@ The study uses the following public dataset:
 Dataset source:
 https://data.mendeley.com/datasets/ftmp4cvtmb/2
 
+The distribution above describes the published raw dataset. Excluded copies
+are stored separately in `data/quarantine_duplicates` and are not part of the
+raw image inventory or train/validation/test splits.
+
 ## Methodology
 
-The planned experimental workflow includes:
+The implemented workflow is organized into three notebooks:
 
-1. Dataset inspection and integrity verification
-2. Image preprocessing
-3. Train, validation, and test split
-4. Deep learning model training
-5. Model evaluation and comparison
+1. Audit raw images and identify exact duplicates or label conflicts
+2. Create fixed stratified train/validation/test splits and prepare local copies
+3. Train the selected models and save checkpoints and training histories
 
-The exact experimental protocol will be documented as the study progresses.
+Splits use a 70/15/15 ratio with random seed 42. Training defaults are 30
+epochs, batch size 16, AdamW learning rate `1e-4`, weight decay `1e-4`, and
+early-stopping patience 7 based on validation macro F1.
 
 ## Models
 
-The planned architectures include:
+Implemented architectures:
 
 - ResNet50
 - EfficientNetB0
 
 ## Evaluation Metrics
 
-The models will be evaluated using:
+Training histories currently record loss, accuracy, and macro F1 for the
+training and validation sets. Final held-out test evaluation is still pending.
+
+The planned test-set metrics are:
 
 - Accuracy
 - Precision
@@ -65,13 +72,33 @@ The models will be evaluated using:
 
 Confusion matrices and ROC curves will also be used for analysis.
 
+## Runtime
+
+The notebooks target Google Colab and require Google Drive mounting. Use the
+Colab-provided PyTorch and Torchvision builds so the runtime can select
+compatible CPU or GPU packages; these platform-specific packages are not
+pinned in `requirements.txt`.
+
 ## Repository Structure
 
 ```text
 OSCC-Magnification-Study/
 ├── data/
-│   └── raw/
+│   ├── raw/
+│   └── quarantine_duplicates/
+│       ├── remove_label_conflict/
+│       └── remove_same_class_dup/
 ├── notebooks/
+│   ├── 01_Dataset_Audit.ipynb
+│   ├── 02_Data_Preparation.ipynb
+│   └── 03_Model_Training.ipynb
+├── src/
+│   └── oscc_study/
+│       ├── __init__.py
+│       ├── dataset_audit.py
+│       ├── data_pipeline.py
+│       ├── paths.py
+│       └── training.py
 ├── outputs/
 │   ├── dataset_audit/
 │   ├── figures/
@@ -83,11 +110,15 @@ OSCC-Magnification-Study/
 └── README.md
 ```
 
+Run the notebooks in numerical order in Google Colab. Notebook 01 writes the
+audit and split CSVs; rerun it when those artifacts should be regenerated.
+Reusable data and training logic is maintained in `src/oscc_study/`.
+
 ## Project Status
 
-This repository is currently under development.
-
-Code, experimental configurations, and results will be added progressively.
+Dataset auditing, split generation, data loading, and model training are
+implemented. Held-out test evaluation, comparison figures, and the final
+research write-up remain in progress.
 
 ## Dataset Citation
 
