@@ -31,6 +31,23 @@ def locate_project_directory(laptop_root: Path) -> Optional[Path]:
     )
 
 
+def _raw_image_files(project_dir: Path) -> List[Path]:
+    """Return image files under data/raw, excluding quarantine targets."""
+    raw_data_dir = project_dir / "data" / "raw"
+    quarantine_dir = (
+        project_dir / "data" / "quarantine_duplicates"
+    ).resolve()
+    image_files: List[Path] = []
+    for file_path in raw_data_dir.rglob("*"):
+        if not file_path.is_file() or file_path.suffix.lower() not in IMAGE_EXTENSIONS:
+            continue
+        try:
+            file_path.resolve().relative_to(quarantine_dir)
+        except ValueError:
+            image_files.append(file_path)
+    return image_files
+
+
 def print_image_inventory(project_dir: Optional[Path]) -> None:
     """Print raw-image counts grouped by magnification and class.
 
@@ -47,9 +64,7 @@ def print_image_inventory(project_dir: Optional[Path]) -> None:
     print("Resolved project_dir:", project_dir)
     raw_data_dir = project_dir / "data" / "raw"
     records: List[Dict[str, str]] = []
-    for file_path in raw_data_dir.rglob("*"):
-        if file_path.suffix.lower() not in IMAGE_EXTENSIONS:
-            continue
+    for file_path in _raw_image_files(project_dir):
         relative_path = str(file_path.relative_to(raw_data_dir)).lower()
         magnification = (
             "100x"
@@ -105,12 +120,7 @@ def audit_dataset(project_dir: Path) -> pd.DataFrame:
             "md5": md5(f.read_bytes()).hexdigest(),
         }
 
-    raw_data_dir = project_dir / "data" / "raw"
-    image_files = [
-        file_path
-        for file_path in raw_data_dir.rglob("*")
-        if file_path.suffix.lower() in IMAGE_EXTENSIONS
-    ]
+    image_files = _raw_image_files(project_dir)
     with ThreadPoolExecutor(max_workers=16) as executor:
         records = list(executor.map(audit_file, image_files))
 
@@ -172,6 +182,16 @@ def apply_audit_decisions(project_dir: Path) -> pd.DataFrame:
     """
     audit_path = project_dir / "outputs" / "dataset_audit" / "dataset_audit.csv"
     dataframe = pd.read_csv(audit_path, encoding="utf-8")
+    normalized_paths = dataframe["rel_path"].astype(str).str.replace(
+        "\\",
+        "/",
+        regex=False,
+    )
+    raw_path_mask = normalized_paths.str.startswith("data/raw/")
+    quarantine_path_mask = normalized_paths.str.startswith(
+        "data/quarantine_duplicates/"
+    )
+    dataframe = dataframe[raw_path_mask & ~quarantine_path_mask].copy()
     conflict_hashes = set(
         dataframe.groupby("md5")
         .filter(
@@ -258,8 +278,13 @@ def create_stratified_splits(
         regex=False,
     )
     raw_image_mask = normalized_paths.str.startswith("data/raw/")
+    quarantine_path_mask = normalized_paths.str.startswith(
+        "data/quarantine_duplicates/"
+    )
     clean_dataframe = audit_dataframe[
-        (audit_dataframe["audit_decision"] == "keep") & raw_image_mask
+        (audit_dataframe["audit_decision"] == "keep")
+        & raw_image_mask
+        & ~quarantine_path_mask
     ].copy()
     split_dataframes: Dict[str, pd.DataFrame] = {}
 

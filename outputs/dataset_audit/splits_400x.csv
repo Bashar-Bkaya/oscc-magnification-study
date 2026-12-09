@@ -1,674 +1,674 @@
 rel_path,magnification,label,md5,is_duplicate,audit_decision,split
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_109.jpg,400x,Normal,d2f263fbb90f0d311486b90fa31bb051,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_119.jpg,400x,Normal,5090ce6bf8358989f75a15171a2df3af,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_127.jpg,400x,Normal,7a2bb4b852e0b1e14713831be3b36d10,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_13.jpg,400x,Normal,c77d41117df58744f3dc61a0576255b2,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_134.jpg,400x,Normal,f872edfbddee524786c976ce3b7fb74c,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_141.jpg,400x,Normal,0aec280909c1927f5bc50ba5fcf0e4da,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_145.jpg,400x,Normal,25ae657353e98a39c6becb4b3a8d4693,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_160.jpg,400x,Normal,040f0c9b9e9569230f992b2686ade0c4,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_164.jpg,400x,Normal,f129682cee0fbe0e82f2113b35cd7d94,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_170.jpg,400x,Normal,964c0159d5d19d8d6042032f90632289,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_187.jpg,400x,Normal,2b3b2daf90e856299a5b87c7929f46ed,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_189.jpg,400x,Normal,6cdc8a0453b3cf32529ddda42f00fb39,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_191.jpg,400x,Normal,747aab2a7e9543b68b23bfda72d72dde,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_192.jpg,400x,Normal,9440759e356f0230001e25fa967ac5e9,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_198.jpg,400x,Normal,3968ff3ab7465c747764a20cf040c0a4,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_199.jpg,400x,Normal,e8a3821e88e2c9577309636bb6f10b62,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_200.jpg,400x,Normal,6c3d00a4c88ae52abb2209fd4196d8ac,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_21.jpg,400x,Normal,d44af27c5bbd18b3b35920724f6d72f3,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_33.jpg,400x,Normal,1c66f85f6463c485cd11063af96562e8,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_6.jpg,400x,Normal,a3abd43986a5457a99ab98afbfbf6ec0,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_60.jpg,400x,Normal,5912c6d069cb8e19d9a9f73e01590b5a,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_61.jpg,400x,Normal,499b053780ac295d635d38b5297e3832,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_62.jpg,400x,Normal,d94711fbbc213f5887a6ba806c7ad64b,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_63.jpg,400x,Normal,4c0cc72795fa850d374a3f40146adc6a,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_77.jpg,400x,Normal,3c6071316d7a9265098638240377be9e,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_78.jpg,400x,Normal,a3fde15f3c707743d1d0bb3b68ca0f5a,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_84.jpg,400x,Normal,56003430ae4766ea62ff56b705ae5258,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_95.jpg,400x,Normal,29b1a504fac694b5c62900495e7ac2bb,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_98.jpg,400x,Normal,ca0e010f8a9a81ff0a5972232ca7489a,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_10.jpg,400x,OSCC,d854a6dcb0b5240c488686fc856120e8,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_123.jpg,400x,OSCC,599aa60c14f8aa8b779febde0e700f01,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_126.jpg,400x,OSCC,ac191d8aa66efcc245147dad133e4eb2,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_130.jpg,400x,OSCC,62983bbbc2137d3070e50a1e65ee3e4e,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_136.jpg,400x,OSCC,88b96b3807e081d24c269cb34f197f32,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_137.jpg,400x,OSCC,05a1ae5a676df14a04f5cecec843bdfe,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_141.jpg,400x,OSCC,197df4355c8ab1fb077850ca8af5b1b2,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_153.jpg,400x,OSCC,ab8914256c15a097d650a2ff8d73dd1f,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_155.jpg,400x,OSCC,0f0cb6aabc2d523402e4b3ac0cbea053,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_157.jpg,400x,OSCC,d46be82fd73824955a890f794f13d35e,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_161.jpg,400x,OSCC,75ee4cc2262c71b7719f41cc75815fdb,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_164.jpg,400x,OSCC,b0533f8b3b8b461cc33916f40922efe1,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_170.jpg,400x,OSCC,367fd43c4bbd6937e08c4e680321554f,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_172.jpg,400x,OSCC,610dee779e316decc1995339c092ec5b,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_174.jpg,400x,OSCC,cffe5b49b573f40695709c212193b589,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_176.jpg,400x,OSCC,f393ad2498080fa10c2da92cc3206aab,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_178.jpg,400x,OSCC,b28fc8f3d8ca63b1b7e6ed6ed7958642,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_179.jpg,400x,OSCC,8b5391edd26e9905be8a1c90ec7dc05d,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_188.jpg,400x,OSCC,70ae31f208ade3debd995f44bedfe2e9,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_203.jpg,400x,OSCC,6569f598f377be8f88f4a5542861c905,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_204.jpg,400x,OSCC,4d4b28ae165c8fd92dec8b2a1f7e23c4,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_206.jpg,400x,OSCC,9b5c542536676e63130c70c4652729ea,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_222.jpg,400x,OSCC,3f0902d3e794e00c2f8739f011b26f4c,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_224.jpg,400x,OSCC,c5824dbdbb00ca999f568dc759b808d3,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_237.jpg,400x,OSCC,4441da300f4b1a74764b8dfbe4a14389,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_241.jpg,400x,OSCC,040e07ea344875fd4d5bcf546070fa81,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_252.jpg,400x,OSCC,b0aa09d1573cd2a2e84532cf96b4231c,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_271.jpg,400x,OSCC,e47f36a84d4b8f061351f5b8acac515c,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_272.jpg,400x,OSCC,f71449500f9f57cbb863a4e286e1e6f9,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_275.jpg,400x,OSCC,5f39445e1da6d859a06c6cb8b39249e9,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_284.jpg,400x,OSCC,d2bdf76f28ebe8de5cd4f8e5654a9333,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_287.jpg,400x,OSCC,2a4193df9b78d0db803805f7e6b58104,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_297.jpg,400x,OSCC,3ba078a4e4c9a1dfcdfbe965fd419bf8,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_303.jpg,400x,OSCC,be20eccbe7591f75688367b77cfe9d15,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_32.jpg,400x,OSCC,51cb77469bbd62a904c64ba47111afed,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_337.jpg,400x,OSCC,ca4c09b7ed20366da96c46d9719ab96e,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_345.jpg,400x,OSCC,054be21230f5d3825f4328074a74c72f,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_35.jpg,400x,OSCC,914ee9daaada0f4c37fd0340475c8200,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_352.jpg,400x,OSCC,c4a9bf64f4a1d21fe44cbcd8bdbe523f,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_357.jpg,400x,OSCC,fc11d04779ae2480384b532aefb6fff0,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_360.jpg,400x,OSCC,b4a83b61de405f48f7a2cc871bd10fdd,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_361.jpg,400x,OSCC,654dfea5dc2f306c291f6ddc67c91951,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_370.jpg,400x,OSCC,df1d1f193f8bf0aa26091df09d92b80b,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_373.jpg,400x,OSCC,993d42886035c308bd95251a9033d368,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_377.jpg,400x,OSCC,3eaf5d9b0a44ef09f6a70f299c4d7918,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_404.jpg,400x,OSCC,e9c0586b06d5aa3ac9953354f844aac0,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_406.jpg,400x,OSCC,a036237ea1390a73a4f5b0282a5eee42,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_411.jpg,400x,OSCC,1fe5f5a860e900a5719349e617c0d955,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_413.jpg,400x,OSCC,e7109dfce943c2fe01cf74e51802462c,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_418.jpg,400x,OSCC,db02dedf2ff2f82e23cb0576dcff1f0c,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_422.jpg,400x,OSCC,a3ba399b3a416b3a098bb64467e4bf58,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_424.jpg,400x,OSCC,c4378211a310c79c3f5417483de65966,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_425.jpg,400x,OSCC,e0fd775db8389932320527bb7c73de3d,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_428.jpg,400x,OSCC,198dcd2069d08783c35694d84b7483b5,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_430.jpg,400x,OSCC,379a1da2844ec912c6dd646f9ea4b13a,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_439.jpg,400x,OSCC,0ca2f0e80d44a739f26d64fcfb7a90e4,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_440.jpg,400x,OSCC,e11f8f1704abf6d8b147ac9de96c58f4,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_441.jpg,400x,OSCC,b8dd08c68025d7d2ff59436fba062f5c,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_443.jpg,400x,OSCC,6e3053ee5b7230f4411ecdb5c56352e9,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_452.jpg,400x,OSCC,2dbc922fef540134bb71660d31208c8d,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_454.jpg,400x,OSCC,c4c292d04cb1981f1e37fab67f25a94d,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_456.jpg,400x,OSCC,b6a9ca53885823e1126a92ddcb49f492,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_463.jpg,400x,OSCC,12746c0848a06d41db9545de6593f805,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_47.jpg,400x,OSCC,56940858213638d3c58bfeca4deecab4,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_476.jpg,400x,OSCC,b46214ce87b26bb1f64454a7b82f97f6,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_479.jpg,400x,OSCC,1b668ff314a0a5bf1bca9551ea487d6b,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_485.jpg,400x,OSCC,77121837062277712e3f23068dae540d,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_8.jpg,400x,OSCC,800a2ce8b3860702f6516cbfe9c51e5d,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_90.jpg,400x,OSCC,8480cc0b5b548fadb35e54583546b765,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_94.jpg,400x,OSCC,58dc9b6f27bfa8eab0b8cbd61626a217,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_96.jpg,400x,OSCC,b4b5d8e6a50951a6ba7778f3c692cae9,False,keep,test
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_98.jpg,400x,OSCC,8f5c40f9834d445c889807df1d817142,False,keep,test
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_1.jpg,400x,Normal,3e9db654d35cf3e9885cf39ebcc9035e,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_10.jpg,400x,Normal,a4deb658eeb6c50a82c92a43f72a06d8,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_102.jpg,400x,Normal,cbe2b95f8a63909d1182af74fcfc4303,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_103.jpg,400x,Normal,b41cbcb3ab0fb8d70eb4b6fcd72dc3eb,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_105.jpg,400x,Normal,0f0387f6e79de33af15ffae9ef757069,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_106.jpg,400x,Normal,45803d78465dee0f4b1c37f3ccb8a04f,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_107.jpg,400x,Normal,00694a3341b55056af3ba4a89d4d376b,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_108.jpg,400x,Normal,36f5411a8001fa0cfcd1f10e9c944dd6,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_11.jpg,400x,Normal,8581b72bde21399c798e887500e4cdfa,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_111.jpg,400x,Normal,b5d3d1c6d6c3d74d9f2404312003c739,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_112.jpg,400x,Normal,3c35a12c9760e641e58349de5b483b8a,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_114.jpg,400x,Normal,fd4955104ddf489ff506e41283d15441,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_115.jpg,400x,Normal,f66888aade8047371e14e865ed40908c,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_116.jpg,400x,Normal,ca6fd344ffaca97c735958aacd99d4b0,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_117.jpg,400x,Normal,a6066f2829ecb99deb4b5dbcd1ff057a,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_118.jpg,400x,Normal,25e76e207c5a10920713fc6cba05278c,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_12.jpg,400x,Normal,e690ae07d5129648d3732c8bf4aadf5b,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_120.jpg,400x,Normal,ac62606287ff70f97413487c49b744ff,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_121.jpg,400x,Normal,02a8ceda0a7635c466aa7ae9a80f83e3,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_122.jpg,400x,Normal,8874932051ee0ee7994fa8fd06afb39f,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_123.jpg,400x,Normal,4e5c334e211ee20b012357dac43e5441,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_124.jpg,400x,Normal,d1e7df5acece21e425eb027e49232aa1,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_125.jpg,400x,Normal,ef4d8410027d2387e7af191d8ee70094,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_126.jpg,400x,Normal,0dc0638bc33072ad9bf9801d08d90a69,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_129.jpg,400x,Normal,506d27fee4762e5f932db62f4e92c087,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_130.jpg,400x,Normal,fa7f8446516e119a110b0b5fd4761dbc,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_131.jpg,400x,Normal,669dbc5c6882dac3c608fd47573e41db,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_132.jpg,400x,Normal,55d9cd24f398697965b94ef01e915cca,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_133.jpg,400x,Normal,dd4a91fcce3266f509850236f16d139d,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_135.jpg,400x,Normal,e48e388895351b4cd649a9a28143fb65,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_136.jpg,400x,Normal,2314057681c964dcdabdad4d63a3fe36,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_137.jpg,400x,Normal,c2a8510cd9c85f930bb9d45227d9e813,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_138.jpg,400x,Normal,c0690890ad5cf5f3f2324c26b0330931,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_139.jpg,400x,Normal,b3c2269c2fe44cad73f4b498442d61bd,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_14.jpg,400x,Normal,078c8f13f2b5cbc95f0853032b13d661,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_140.jpg,400x,Normal,b47654425ab88dbd8f227db3ea238a43,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_142.jpg,400x,Normal,62157299586ffd2f12580b9f5f3f0cde,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_143.jpg,400x,Normal,5fab254de020306a43e3148787156956,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_144.jpg,400x,Normal,37e7876688a7574ccc0b0611007755d2,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_146.jpg,400x,Normal,ff160ec53306cd7db13c6d3550b57367,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_147.jpg,400x,Normal,c51dead9b502da515651754a7e2addb8,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_148.jpg,400x,Normal,6307e11fbe1289db3e01e5364165627e,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_149.jpg,400x,Normal,3ba556b72aa6ae2d00f5d7bf0bc0ba18,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_150.jpg,400x,Normal,5ad09132016a6940cbde5ab32ddfa430,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_151.jpg,400x,Normal,91df51e3e36e9a0cfbb9768cbc9d3cc0,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_152.jpg,400x,Normal,549b2c43c6d1137b0a1c27b90d1ead57,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_154.jpg,400x,Normal,9df60915406fb5f443a079d6c0b47fc4,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_155.jpg,400x,Normal,eddd999d3c3563bf07b1cd84e037e881,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_156.jpg,400x,Normal,78f716386d8cafdd619b2b5d01f8f50f,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_157.jpg,400x,Normal,b46039025330cd2cd3e0900cc2bf4276,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_159.jpg,400x,Normal,83b2f482067cc2ba5828716176f07765,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_16.jpg,400x,Normal,c324b6c802f8025774813254106e3668,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_161.jpg,400x,Normal,c048a1654b27d397794f5285d3b380dc,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_162.jpg,400x,Normal,c05b416a38f2dc7f5f8ba2c2e406df34,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_163.jpg,400x,Normal,61e1e9dba3b668c3dbeb3d8bf3e5b0c5,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_166.jpg,400x,Normal,58ff9306e241eb59608aea30cde82772,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_168.jpg,400x,Normal,c4023e72d89c8ae2f7ebb19fbe5fc3dc,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_169.jpg,400x,Normal,b157724236148bd11c940821bb6a0c5f,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_171.jpg,400x,Normal,2aa09a47e3d36484cc193006450c0b5d,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_172.jpg,400x,Normal,2258884f2da7ba43f9c532f34aa06155,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_175.jpg,400x,Normal,d9fcb47af0dc8e4fdbff2a5d3e592a90,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_18.jpg,400x,Normal,9aeb29bce5d719f4107cba82c74e6612,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_184.jpg,400x,Normal,6d6eb9937d6ada7d482a4c40839b3c35,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_185.jpg,400x,Normal,e3f2bf922c3fc94a32aa4545ba54eaba,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_186.jpg,400x,Normal,2a5ed7fa032d1226f128941a427656cc,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_188.jpg,400x,Normal,97d3c0291e18646ae0df6ae1172095ee,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_19.jpg,400x,Normal,4202c839f62edcfa6cb1378631cf2607,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_190.jpg,400x,Normal,b63d613b803e8aa6c4a06a457909a2ea,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_193.jpg,400x,Normal,bdaa2302bc67770c8f7e68b78d32824a,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_194.jpg,400x,Normal,20f5934f86951689a238a0b15b48506d,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_195.jpg,400x,Normal,6bbf628eb4854893038888d2a508fb51,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_196.jpg,400x,Normal,3bb44647fd92edbb4a9641f564de7017,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_197.jpg,400x,Normal,d060e9f3e43e8e2093189f2b74af571b,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_2.jpg,400x,Normal,cc386573e0d64d706eb00f3c979786f8,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_20.jpg,400x,Normal,10ea2809cc4095f583097f9305db7f23,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_201.jpg,400x,Normal,65b6a1a4392d293811659349ccc9731f,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_22.jpg,400x,Normal,0c8df0cad01aff19654170155d68e519,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_23.jpg,400x,Normal,42b8bec4b18861008ef3708d1b0495eb,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_25.jpg,400x,Normal,54921aa50f5158b805d9cd8e8998fe49,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_26.jpg,400x,Normal,840ff7200a780887786e1bcbc01b418a,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_27.jpg,400x,Normal,3b2799899bf14980defda9ac485e1104,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_29.jpg,400x,Normal,528b532b0470efbbe9b3dcdd27f0281d,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_30.jpg,400x,Normal,83fece96e9b75203cc496fc1471cc2c6,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_31.jpg,400x,Normal,3d5edad590ef43cad19641b779740f61,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_32.jpg,400x,Normal,9d9283fe7a70dcdfac8663920fee8e11,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_34.jpg,400x,Normal,af76387e410bf1370cbe0725921c24a3,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_35.jpg,400x,Normal,ae2e7d45f623df5c70061b3626ce925e,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_36.jpg,400x,Normal,e100248bf26f1de23bbbf4862c8dcaaa,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_37.jpg,400x,Normal,527769be305bd8d1c0185d713300cc67,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_38.jpg,400x,Normal,949a4ee7b7776ff11d8dca4171b0cc22,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_39.jpg,400x,Normal,a976d48508bc14040a5ed3f3dbda3b3c,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_4.jpg,400x,Normal,dff0c760699d497b3eb810a0d21b7fa8,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_40.jpg,400x,Normal,04d5f8ee7efdf6c076c6b74a0c6f4d01,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_41.jpg,400x,Normal,15f4f0e9013c5fd72c677ea120d6f33c,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_43.jpg,400x,Normal,84a3cfa64b2cd731e934833c3c4ac1b3,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_44.jpg,400x,Normal,017017a325aca1c1a538c1e74b6ff336,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_45.jpg,400x,Normal,08ce74e6580aa24f7b1cf4d301d97ccd,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_47.jpg,400x,Normal,20ea135002052f4a2fdb288d89692de5,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_48.jpg,400x,Normal,827f3a2561309c4333d712d8cec50dc0,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_49.jpg,400x,Normal,a6f42cc87115b76ae5ce2dd798d8e3a7,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_5.jpg,400x,Normal,f6b34fa9536edae716209f36a1af3f0d,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_50.jpg,400x,Normal,61b4faf02f244c3648d07bc80943b31f,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_51.jpg,400x,Normal,d0714126cd166437ecb6249ae128e2a8,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_52.jpg,400x,Normal,bb88bd51a9c0abb44c4aaddda7c54fb7,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_55.jpg,400x,Normal,a3a46f29d6eb92f02d6b02d2ee3be9a6,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_56.jpg,400x,Normal,3c8c326348a49bf5a0298ce9339cbf40,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_65.jpg,400x,Normal,f2fd24083e5df73bf1e389b7d9ded089,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_66.jpg,400x,Normal,d9185b3cd9538a42fd2fb2f872df13d7,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_68.jpg,400x,Normal,b8dc46c393ebb10b43984996b377a056,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_69.jpg,400x,Normal,67b83f1af66b470ca9a53588e69fbd29,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_7.jpg,400x,Normal,5bd359856f083c060eea78188aeec04b,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_70.jpg,400x,Normal,9c3338ea65c525541713406fd8078cf3,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_71.jpg,400x,Normal,3000770f39f12b3901fe460c5020d65c,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_72.jpg,400x,Normal,7fc38e9e58d70d6f13400afb0aeada6d,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_73.jpg,400x,Normal,651b8c55eb373cad593c3848ef826743,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_74.jpg,400x,Normal,afd2d1530d5fc73ec9e22c4c37392e38,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_75.jpg,400x,Normal,b6bf27eb43960e90d59d37105a208898,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_76.jpg,400x,Normal,a8e8550b13e3bfe40ce64ebc4dab88e5,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_8.jpg,400x,Normal,35dbf040c61e32607ee747c84ab3e49f,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_80.jpg,400x,Normal,09b2f4951d332a5ae2bcfa11218fb1d6,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_81.jpg,400x,Normal,3313933f6b213dd7527bad38e5706818,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_82.jpg,400x,Normal,f07ca4006465dbda373947c731f7775c,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_86.jpg,400x,Normal,2875bb5c15bbe99d6883f5e24ea148ab,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_87.jpg,400x,Normal,521388d73568bb4959338ac087f9e28e,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_88.jpg,400x,Normal,5f200ad932bb27f408163304b3e7004f,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_9.jpg,400x,Normal,240a4795d69c29b3b7405c521f261730,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_90.jpg,400x,Normal,b3d5d233e8964a0b758b3013ba19a870,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_91.jpg,400x,Normal,8eef58f1f8c6a1eb935da4f8da88cb5b,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_92.jpg,400x,Normal,1c78beb953d04238f988d9db51e76d22,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_94.jpg,400x,Normal,95dadab2dfd3c6873209939993e57573,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_96.jpg,400x,Normal,ccb1909f2edcce04d9b6244676b8f9e2,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_97.jpg,400x,Normal,af35edace7000a2590d9de2630cb673d,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_99.jpg,400x,Normal,e063cb96bd270c9779799240c4ebf0ca,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_100.jpg,400x,OSCC,0720897beee2ae280aa8df6d98c01f8e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_101.jpg,400x,OSCC,c8b8189b97b00adf537a973bfaeaaccc,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_102.jpg,400x,OSCC,3113737a6838ac28b95f2671ee72955e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_103.jpg,400x,OSCC,60d1a0308a101aed80fddcbccc46b0ee,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_104.jpg,400x,OSCC,1eb65473e6cfa05d05de0fa6b7c0af30,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_105.jpg,400x,OSCC,992dbcd0b06aeefa08c175ea4a481253,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_106.jpg,400x,OSCC,0f6ed8d2909128207e4f4286dfa3e6d4,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_107.jpg,400x,OSCC,2757e90cca12f844460ee644445c4424,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_109.jpg,400x,OSCC,b26c4d11b90c4d0066cc9ab321fd0c3f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_110.jpg,400x,OSCC,eafc315f52362ef146412632d3ecd2e2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_119.jpg,400x,OSCC,79ad9fdc28ea060f14789e690a55631d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_12.jpg,400x,OSCC,1774bde0eebc886d26cc59bd2e7b7430,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_121.jpg,400x,OSCC,d809b1367f4f797f0e7c559fdd7b829b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_122.jpg,400x,OSCC,7b36798196747efa3d23f77a1838a5d9,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_124.jpg,400x,OSCC,6e90717cd8e23552f41d50ae9e9d2142,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_125.jpg,400x,OSCC,a01fcdab45ae4f26322151f69741fc1d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_127.jpg,400x,OSCC,11369d070e08ae05fd15afd4af05501e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_128.jpg,400x,OSCC,494e7c9702380dc52c5ac92c11cc8c34,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_129.jpg,400x,OSCC,d1904a110a963f839878fb00eaadf192,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_13.jpg,400x,OSCC,3ce81bf65428180de1c8c3211e31ec30,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_133.jpg,400x,OSCC,44ed1af70cd342872e3c514d7cb36f53,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_134.jpg,400x,OSCC,e1777697bae9338f0ef6d645269a15c9,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_135.jpg,400x,OSCC,97888241ba3ed8c41e58ddd2f3750a57,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_138.jpg,400x,OSCC,bd790becad7f90e997fb2227b8587c89,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_14.jpg,400x,OSCC,03e18410070bb14a17addae729c2f280,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_140.jpg,400x,OSCC,9625a9d2acc578774493dc9c9bc45f04,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_143.jpg,400x,OSCC,56ec0911090e818195617c44c9fbb3fe,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_144.jpg,400x,OSCC,28de14d6c298ff629b9a35d0cf49627e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_145.jpg,400x,OSCC,e313af475155709dabec8eb1380b92da,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_147.jpg,400x,OSCC,7f730c19f097fb1f0b73d31be127a49e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_148.jpg,400x,OSCC,521459f31dd95788ad4214065c631056,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_149.jpg,400x,OSCC,b91234c7c29def2eedb34b0b7aadc8fd,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_15.jpg,400x,OSCC,dec24c428117c6cd5277fde65c9ef95b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_150.jpg,400x,OSCC,393be835c5dd45485049b35dfbff9786,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_151.jpg,400x,OSCC,9de91628ae4539d796f33409c796de0f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_154.jpg,400x,OSCC,71af4dbd9f495ea72643c9b568cf8e8c,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_156.jpg,400x,OSCC,bed9087a2cbb1c26964a189939deae5b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_158.jpg,400x,OSCC,85a5fda362718d9238a8b867d38083b4,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_159.jpg,400x,OSCC,ed4da381003a520c33d281156c5038b9,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_16.jpg,400x,OSCC,f3d27e05496ba0f8969caee844569af0,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_162.jpg,400x,OSCC,10f1443ea5f8eb9677993fb540d8bd01,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_163.jpg,400x,OSCC,0ffc37feb32d38f27aa60bfa547e64f5,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_165.jpg,400x,OSCC,171870f488eb95dd84a0451589328f2a,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_166.jpg,400x,OSCC,29673a4a4ba8c52fe43457c31c81b217,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_167.jpg,400x,OSCC,0530a4368240d345fd256e01bbeffb93,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_168.jpg,400x,OSCC,e2e211f305083206b48cdd0d825a7f9b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_169.jpg,400x,OSCC,f19f3588e56457d2bf61c6e7cf0bf14f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_17.jpg,400x,OSCC,533d28d666513cedf0027eb9b0b75a38,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_171.jpg,400x,OSCC,203519e88ab29ba1a0a01e8f135f5c47,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_173.jpg,400x,OSCC,5d729e2b624bb7d0eb77203102a83930,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_175.jpg,400x,OSCC,63dd97de65c4ef2795f7520a92c9e868,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_177.jpg,400x,OSCC,11d01341a3174dee88c4f056db7edafd,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_18.jpg,400x,OSCC,5535c1de305df1f55c8f2f920c6f64d5,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_180.jpg,400x,OSCC,6dc1aff3678b60bda1945ec2431f7b55,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_181.jpg,400x,OSCC,d6385af4e7715e01a9a7d50dc8c45847,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_182.jpg,400x,OSCC,c08e48a5db07c1f560da5c2186346d49,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_183.jpg,400x,OSCC,1b1d373fa82f49fdf3da073869a1d5c9,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_184.jpg,400x,OSCC,1d86a627919c05a96777f24c59e16003,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_185.jpg,400x,OSCC,5a695e04b48a4ce03e02ba327022473f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_186.jpg,400x,OSCC,fd97343dccb437553f58229f563c8cd1,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_187.jpg,400x,OSCC,93e3773bb4a91b078c468c00054a9de4,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_189.jpg,400x,OSCC,8cb10af50eac3a0394affda921495c3f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_19.jpg,400x,OSCC,babed20f0ccf0a525a4e57c5dfa1fc55,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_190.jpg,400x,OSCC,271d165e0f4ac8aec39b4641e2d948e2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_191.jpg,400x,OSCC,7c5a50e29add8ee8c67a9f7a9b83b34b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_192.jpg,400x,OSCC,7b467025fdd840175e049b94774c2b5e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_193.jpg,400x,OSCC,d24bd20f979b8837c2730e3c7b3f26d7,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_194.jpg,400x,OSCC,650957c0ae2eeedf3e10ff517475a55e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_196.jpg,400x,OSCC,c0399bb07f422f5dc03d3c24b08d9ce6,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_197.jpg,400x,OSCC,f4c12f3a9dc290a63149a73044547322,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_198.jpg,400x,OSCC,89c92ea08dbc3bdc65c0e5168ef31b63,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_199.jpg,400x,OSCC,b971edb1c9ecf74e649ca990433c5c98,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_2.jpg,400x,OSCC,4fa6e4cc0663d3fb25c7b3177941afd6,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_20.jpg,400x,OSCC,c2acb1e10a97fd62ab5d930e570c8c55,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_200.jpg,400x,OSCC,1b27569172e982f4a55a6ba1bdaa22c9,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_201.jpg,400x,OSCC,bedfb7e0210c0cf1b8d64a7526640d26,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_202.jpg,400x,OSCC,ad65c3c8e4ef525b260121669bfc5ea9,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_207.jpg,400x,OSCC,f87467cb3817d0f3d9ce6e4aac69f837,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_208.jpg,400x,OSCC,dd3b0ad0828e434a79dc671a350eb89b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_21.jpg,400x,OSCC,89f9f5381c55966afd4864ef464c1e93,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_211.jpg,400x,OSCC,3632e49ea6ce230487b3b6be04e8b9a6,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_212.jpg,400x,OSCC,3c10b026d36761b17513977dcf853308,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_213.jpg,400x,OSCC,63ca996e803bf922c61303e8fa3f900a,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_214.jpg,400x,OSCC,6b94f21066737e6cb51db5d488038d96,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_215.jpg,400x,OSCC,a07406b1ead64d4b2fe76d36fbc479c7,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_216.jpg,400x,OSCC,33e8dc7ebf2be888a9e501c9a50913d6,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_217.jpg,400x,OSCC,538b68f9a43a2742ef2f594f4ddbbc12,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_218.jpg,400x,OSCC,dae792a946e6590d786443c3e56a2e4e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_219.jpg,400x,OSCC,d3cd5a557ca3230036fba49bc5a00101,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_22.jpg,400x,OSCC,0a2449b11ebb68e070646a1117bb5227,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_220.jpg,400x,OSCC,a31a0470bc667b814b8fa5cf5a0242c5,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_221.jpg,400x,OSCC,60fa5c604be54c1d7e1d162fb4476465,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_223.jpg,400x,OSCC,81b50569350e651fcaed270729c3145d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_226.jpg,400x,OSCC,f5ddb0e6a887d7a97520eec8d241ecae,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_227.jpg,400x,OSCC,303d9da04cb7687ae8fb6074fac8e689,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_228.jpg,400x,OSCC,18284c724ae0413fc30b25f40fbb86ad,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_23.jpg,400x,OSCC,12db014bea78a00edd29f3a3348a009b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_230.jpg,400x,OSCC,220425b86d3a864cefdf4f53e85db516,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_231.jpg,400x,OSCC,b4219eb1fd5b4c83882f29847d5d8489,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_232.jpg,400x,OSCC,7fb4367eb5ce1a834b22fb1979e39806,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_234.jpg,400x,OSCC,0d3fff8032aa98245436bea71324cde1,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_235.jpg,400x,OSCC,c8d85308fdbcb08a08fadf22bfbfa1d8,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_236.jpg,400x,OSCC,c3b8ca4202c8b1e0e74dc43b3867d61a,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_24.jpg,400x,OSCC,c859e10dc9806193640a020bb1d8928e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_240.jpg,400x,OSCC,e20ca936cfce2a5387e5a9ad70612449,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_242.jpg,400x,OSCC,a86d9049a6ca1d3567913463a6ca50ca,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_243.jpg,400x,OSCC,de2b28dea6aaedede9f7c77df407e3bd,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_244.jpg,400x,OSCC,131474040fc24c8ec423dfa788800ab8,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_245.jpg,400x,OSCC,cbf1a9a30341c14a5d5be05248da65c6,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_246.jpg,400x,OSCC,a261892284ddee3b648da60a82fb0261,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_247.jpg,400x,OSCC,62d2f4421a8e9598b3e7b0f9815090ea,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_249.jpg,400x,OSCC,21eb831a20a03e9e283d61032a09ff17,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_25.jpg,400x,OSCC,384a12ee4f4bc8b77bb9a0f45705a047,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_250.jpg,400x,OSCC,88fae4d1d240411cef33a5f5445d9977,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_251.jpg,400x,OSCC,f1b65e6a9d2d4a928b35380e18390178,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_253.jpg,400x,OSCC,920351bcf80d44e242ad1da219f1092a,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_254.jpg,400x,OSCC,8682e6018a8fb19055e5c495e44848c3,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_255.jpg,400x,OSCC,6b39ef36c173b99aa4cfd211876ef251,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_256.jpg,400x,OSCC,1d95304abfb6a66ac74b34ea92dfd87f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_258.jpg,400x,OSCC,0f1f9d62aa6ff657e723534614075666,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_259.jpg,400x,OSCC,635f5ee18cc19bef61039a5c87b10d93,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_26.jpg,400x,OSCC,02be588f86a72fb99190e48929aea18e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_260.jpg,400x,OSCC,a1ab4c5d197d799a95616803989d057b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_264.jpg,400x,OSCC,144cd54a7ec1b92b32d402140160a8de,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_265.jpg,400x,OSCC,2727cd65cd998b9cad070a70b6543c88,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_266.jpg,400x,OSCC,844affc3bfcaf6883af31ee9cf9b59d4,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_267.jpg,400x,OSCC,47db48d41510bf14cf618dc220d23d44,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_268.jpg,400x,OSCC,9b0c25b6178f7c3e4335ae066f9c58ae,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_269.jpg,400x,OSCC,4fef551dce31b5290ce17985a1f01c81,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_27.jpg,400x,OSCC,2d8b11ba5d2edca8d8fb581fab0081ff,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_270.jpg,400x,OSCC,3a01d4d62bc0445791fd83235dbab3ae,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_273.jpg,400x,OSCC,b07950fd1073507fc9cd4f18e0379707,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_276.jpg,400x,OSCC,6a4971c24cac5f19c0e2cd9ad05eadf2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_277.jpg,400x,OSCC,3f37e5b611df39ec641f25889b63dac3,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_278.jpg,400x,OSCC,eebdcacf774cc9248bb55a7b3e9134bf,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_279.jpg,400x,OSCC,b8d78e823a43379ce96a3393cd10d457,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_28.jpg,400x,OSCC,a5fbb2de2406a377023c2c0cb395eadf,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_280.jpg,400x,OSCC,9f311880167d1d2179313eb5995b5bab,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_282.jpg,400x,OSCC,abedf0433672f12c8597c12c6b6792dd,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_283.jpg,400x,OSCC,f69800f575fe39eeefc076c2a1a1b838,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_285.jpg,400x,OSCC,595ece91125f9d87643b3afd7086ae82,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_286.jpg,400x,OSCC,1e99074ef94e33a7b749ff12edef1831,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_288.jpg,400x,OSCC,11f9b21c8c162cd9c8417df657cfd6e6,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_289.jpg,400x,OSCC,c43d43daf3c582159443e4b48ffc0202,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_29.jpg,400x,OSCC,d5e285df04067987e460ba839e3fed2e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_290.jpg,400x,OSCC,5db8d31ef75a8989f3f91426fa091ffa,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_291.jpg,400x,OSCC,6b24e45302124003489584c6726c396f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_292.jpg,400x,OSCC,435e24be3b0f537c7711796e33c1c51e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_296.jpg,400x,OSCC,5df86feb5941776c4277ee495bab4837,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_298.jpg,400x,OSCC,9a342d7f24b70596d72ab587550e83f9,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_3.jpg,400x,OSCC,b6af08b1ff72628024686a009462da2b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_30.jpg,400x,OSCC,5f0d72c06750c26d91d4383166877d3d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_300.jpg,400x,OSCC,c22e6e548bd3e5447ab7afb9488fc9a5,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_301.jpg,400x,OSCC,4c8604eb792bc12de40db30b2d3f2947,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_302.jpg,400x,OSCC,404d030534570ab5587e57bbf6a0b362,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_304.jpg,400x,OSCC,15bc4f773188fd634cf659c60035ed9e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_305.jpg,400x,OSCC,0aa7692295ff4b1469121a4de383c6cf,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_306.jpg,400x,OSCC,c206ac8ee065c2e8271fffa325f041d7,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_308.jpg,400x,OSCC,c1b9867c68fa855334f1872697f9d69d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_309.jpg,400x,OSCC,dc155789015440b0aab5f0f6dd7b0057,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_31.jpg,400x,OSCC,e3d47e8968cb41c50e9819dc89cd5aac,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_310.jpg,400x,OSCC,8a10ff75acfc0fd4c12db2173d1d65a8,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_311.jpg,400x,OSCC,e55f5e36956512b43dd2c11455959438,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_312.jpg,400x,OSCC,050ed3a56869c43ec9b77f7015b47d1c,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_314.jpg,400x,OSCC,4d2b0191d07c480d4d53eeca93f85bdb,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_316.jpg,400x,OSCC,f2414cd0fb170af921c9db0c99f22972,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_317.jpg,400x,OSCC,80c84cccd212213a7b544ba9f9c83831,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_318.jpg,400x,OSCC,729fc473be20e1ce0b2ac52a7a79ff02,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_319.jpg,400x,OSCC,66403e3fce3d5ade297a8eae9df8b5a2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_320.jpg,400x,OSCC,7134b74544425c827429b7512f97e5ac,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_321.jpg,400x,OSCC,1bccc46a55b79af49dd1f6ead251be6c,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_322.jpg,400x,OSCC,af11f8a74759d19540e7595cf935e83a,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_323.jpg,400x,OSCC,8c34b5d16885189a32b3dddb0567b954,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_324.jpg,400x,OSCC,c667d472754ad27c917bc6f4f91f582b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_326.jpg,400x,OSCC,55ea9e50fb88ea5bc36b6a8f65dd0465,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_327.jpg,400x,OSCC,58cbd72705843ca56382b912dd65df7a,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_328.jpg,400x,OSCC,7c78bc6495c910f43f1d65d85c751588,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_329.jpg,400x,OSCC,fd0895d25c640d2dc0784c044b319b0c,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_33.jpg,400x,OSCC,b6f51ad654c4611fb7239b0991144982,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_334.jpg,400x,OSCC,5e127ad37b8ec915340acb63eed2d0d2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_335.jpg,400x,OSCC,db8aa3eb6ab785dbf7dd6777d3bd1e42,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_336.jpg,400x,OSCC,c1c7084b0f4e0cba3f4ffb248ada6147,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_338.jpg,400x,OSCC,432b52ba1891090440f5113ebaeedbd7,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_339.jpg,400x,OSCC,9974297d6bbf40507b2559ae6608d87d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_34.jpg,400x,OSCC,efe18dbddb8b3bedd1ac9d62d07a61d2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_340.jpg,400x,OSCC,6f1cc229a4d9060be74e450733248e9d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_341.jpg,400x,OSCC,23240b34a5b31c51850e9a1232bb2227,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_342.jpg,400x,OSCC,2ad399c3e252ef568cb3949a0c8d437c,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_343.jpg,400x,OSCC,527cd1561a93187456d16dd142af74bd,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_346.jpg,400x,OSCC,dc0c320b5acf643d6d03cb3d04fe0a3d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_348.jpg,400x,OSCC,6463a8ef6e1279c8cde30920e55e73eb,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_349.jpg,400x,OSCC,87205697ec0b4101c29711842c3eb21b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_350.jpg,400x,OSCC,75a267e333b7f79bd530ef243bc033f9,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_351.jpg,400x,OSCC,358183fedb19f2bed9f643a391b59bef,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_353.jpg,400x,OSCC,8d0ed2aaf42d2791a5fdb800d69ca35f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_355.jpg,400x,OSCC,806a71d25ff0bc0b2e0cabea76add996,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_356.jpg,400x,OSCC,72ad961f9d0a9407267a61d0ddf809ce,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_358.jpg,400x,OSCC,763faf40b9edc3222c612526b92712a7,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_359.jpg,400x,OSCC,197f534f5af005d1730252766f5eac9f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_362.jpg,400x,OSCC,7d440e311410bd9027cce5b0bb498205,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_363.jpg,400x,OSCC,8fc378041c191b11680b00c23c2f41e5,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_364.jpg,400x,OSCC,00f8ab2dac49bf9d66e97d13d5dacc1a,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_365.jpg,400x,OSCC,ac69944f2fc34f3de9b8efa1446487a2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_366.jpg,400x,OSCC,505ca766be4ef4910df36fc16b343b34,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_367.jpg,400x,OSCC,6ba42788dc127911d4655cf4f2056330,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_368.jpg,400x,OSCC,57237f3e40fd4d7036755d44099754a4,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_369.jpg,400x,OSCC,279a0d58c1d98c222becfc1b493d3e15,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_37.jpg,400x,OSCC,99c97a0bfbbea3585b82f162c5440e34,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_371.jpg,400x,OSCC,dd3782d38753da881ff753c8f23d97c3,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_372.jpg,400x,OSCC,4067bd6804d3850ed84749a6c7d0acd1,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_374.jpg,400x,OSCC,481aeec7cce9365dfdb9e6a9cb4f91f4,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_375.jpg,400x,OSCC,8eddf5b910a9d0b796ec09e72fffa14f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_376.jpg,400x,OSCC,c930c2c4c40ef4d2db79aa605c1d9888,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_378.jpg,400x,OSCC,f9ab991770b555618706ca30fef46ea4,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_379.jpg,400x,OSCC,7768d4b3dc0d36dd33992adf4a5829e2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_38.jpg,400x,OSCC,2778b249ed5c56574d08df03691fc49a,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_380.jpg,400x,OSCC,dea76a5316a43954010730deda9c2754,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_382.jpg,400x,OSCC,fe8ab8829809cb92816785a352984ee5,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_385.jpg,400x,OSCC,4c0b2e0f41260723eaaf28ade20871ff,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_386.jpg,400x,OSCC,83eaec75c3f2030d2922038050e68c76,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_387.jpg,400x,OSCC,4ec8893e48500e6b61f5eee63ec33cee,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_388.jpg,400x,OSCC,6312e84a41d8946d3902471ccf859e6d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_389.jpg,400x,OSCC,1891331ac27da75e8d147d7a5d3c7103,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_39.jpg,400x,OSCC,bb9bcdeea1f6be512e948223be6651ae,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_390.jpg,400x,OSCC,9d96f2479f648155caea8e067e070838,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_393.jpg,400x,OSCC,8dac634e18db28124ebc1b6d7746ac61,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_394.jpg,400x,OSCC,41bef42f8c4034da211550a6369d3c9f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_395.jpg,400x,OSCC,957a8348db409adfc66c672d40376bd7,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_397.jpg,400x,OSCC,4b8ed8501c0e20397eadb9425f2ce0e0,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_398.jpg,400x,OSCC,1d103e36ec9ce98e6af13a48803b91b8,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_4.jpg,400x,OSCC,f33f73ad653414aa02bf04092ba534e2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_40.jpg,400x,OSCC,1af53c521d90db3c127b92b0ba2e818d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_400.jpg,400x,OSCC,f92d808f3d5e1fe064e96defd0ead527,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_401.jpg,400x,OSCC,a8fab33ed8bf4d5a92ccbc7c35f81aa2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_402.jpg,400x,OSCC,a35e7b4d6d6c5489653115fc1c81957b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_405.jpg,400x,OSCC,11e689456d06db257fc32877d5a5fbea,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_408.jpg,400x,OSCC,857e0a14237b569361933a5ee3ab3cb8,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_409.jpg,400x,OSCC,de82f44b395ee03b3b521df45c052173,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_41.jpg,400x,OSCC,d5c545325a19259683186bf156b8c963,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_412.jpg,400x,OSCC,723591e661ed5ae7d6a440772c7cdb24,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_414.jpg,400x,OSCC,9e2d7df88ad9dca4ab6711b9eb6a20e4,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_415.jpg,400x,OSCC,f88e2b2aeae8bd36294df4feae6fee70,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_417.jpg,400x,OSCC,6af19866f0f920c8662b2f34289e43ef,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_419.jpg,400x,OSCC,14870419234f471a8b46ac14568fa35f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_420.jpg,400x,OSCC,ea8cb0834897e7bc48f84cac818f50bf,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_421.jpg,400x,OSCC,7a44359dbba30d1fcfaa3bc4724eac0b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_423.jpg,400x,OSCC,1b7b4a2e8b917b312ce48ed88141fd3d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_426.jpg,400x,OSCC,57536f3013f3f50188a5b33b2d0b0564,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_429.jpg,400x,OSCC,35ee2050b287d88333a629467598850c,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_43.jpg,400x,OSCC,0a372c561698d6fd6af70da4c7432578,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_431.jpg,400x,OSCC,6b6e8b75d7014a057766055f88214afb,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_432.jpg,400x,OSCC,7145e09b788726e2a1cde359089fd105,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_433.jpg,400x,OSCC,7571200b056723447f5b11c70bcd3a26,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_434.jpg,400x,OSCC,00125ae6e4c6d6cc5e98861e54c78ec5,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_435.jpg,400x,OSCC,c6685e688940b4263a8010310db23e6f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_437.jpg,400x,OSCC,4c370fb74bcd0bdb63447ae5a23c1d19,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_438.jpg,400x,OSCC,072c734cc950757bb7e144d973611574,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_44.jpg,400x,OSCC,a43b85bd47e10a7ebc864e6320b9ca6e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_442.jpg,400x,OSCC,d2ea88b814067e2f1456f8e28bb6c7be,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_445.jpg,400x,OSCC,7d4ed395c3ef5ed04fcaf278aa5fcf27,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_446.jpg,400x,OSCC,f08637f5cd6b7e94d5e3d6381094e562,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_447.jpg,400x,OSCC,2eb84d6f4a0bfda8b3f23444592b55c7,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_448.jpg,400x,OSCC,bd1952cbeb30395af31eaf8f714c0065,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_449.jpg,400x,OSCC,405ae9b9c54595428fe6b98e5a5d932b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_45.jpg,400x,OSCC,8650ee27b98a2996bf274a84156fa165,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_450.jpg,400x,OSCC,10dbec2178d676ec6bce95c6d66bef59,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_451.jpg,400x,OSCC,38f763484612f35e4a2e850f45e8f4a1,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_455.jpg,400x,OSCC,ed74378270af3beb400470aa12480296,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_457.jpg,400x,OSCC,c797462bc4cdfdff69afe567cb7d469b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_458.jpg,400x,OSCC,9b122c217cc1dbde0414c728adec1a7c,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_459.jpg,400x,OSCC,58937e9e4a5b790c0ad314528ce5b06e,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_46.jpg,400x,OSCC,2c8182a5c23971b2bbd6a1512527bccc,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_460.jpg,400x,OSCC,c89c4116771f3b0b1b79ffb32aea8839,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_461.jpg,400x,OSCC,4788882372cd288d709d13e0457bc6fa,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_462.jpg,400x,OSCC,bf912b1dd8c398ca1e3d9042b62fb063,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_465.jpg,400x,OSCC,df2876f4debd7dce3dc87ee21a240db9,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_467.jpg,400x,OSCC,2def04bded2b810e02900425bfc25d0b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_468.jpg,400x,OSCC,5960bc9479ede22471ae54917ba32c7c,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_471.jpg,400x,OSCC,93f2263204080a581ceba6f21ca57220,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_473.jpg,400x,OSCC,1f09e060ed42a9d750856ef088fc025b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_474.jpg,400x,OSCC,cf518358a4d5095f85579d7bece0811b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_475.jpg,400x,OSCC,8baeb64f10c1e7672897644dce503476,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_477.jpg,400x,OSCC,e5f3ffb4d2abe0ce3293e89cbdeddc02,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_478.jpg,400x,OSCC,7412f0077b6f950865539515de68b2ce,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_48.jpg,400x,OSCC,c73551cb8444c67627ffd9e5c878fbbd,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_480.jpg,400x,OSCC,9b1565b3463217a1e27766efe459808d,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_482.jpg,400x,OSCC,1afbcc82dd85f9baf79d43d72ba2ddb0,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_483.jpg,400x,OSCC,4b823d87fd13a328f74d118b1ef55376,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_488.jpg,400x,OSCC,87b81865d554f45c5545723692a19b66,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_489.jpg,400x,OSCC,640306a6c60fcae27ac9f1f8b9bb55b9,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_490.jpg,400x,OSCC,8dc2802e7340326a6899807aff694d33,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_491.jpg,400x,OSCC,da7faa6a24265713b2f2f67411cf1c96,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_492.jpg,400x,OSCC,0f735dc155f66de0d06ec9497f6feea0,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_493.jpg,400x,OSCC,75ee2d61f90cab63fabe1c3cb658c4d7,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_494.jpg,400x,OSCC,3ab114d63714cf0ac82080b3758de4d7,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_495.jpg,400x,OSCC,c856bea733e7f7ec7ab0c064f5e5014f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_50.jpg,400x,OSCC,f2b4c6994c44433f5e4d807fb7beffc4,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_51.jpg,400x,OSCC,3ae8ae4ddb89ce323147c54e4c874690,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_53.jpg,400x,OSCC,96daf8bd4cc7b838377dbfcec22b7dcd,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_55.jpg,400x,OSCC,28ba7c7f637a6e5580e5535ff8667418,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_56.jpg,400x,OSCC,527f509845940120460521cd548782c4,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_57.jpg,400x,OSCC,c4616c8d8c1cdeaae251090ef56bc46f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_59.jpg,400x,OSCC,3caa8806973021dffed2f27d2572ccd6,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_6.jpg,400x,OSCC,4445c099d480d9110c599bce8b0a3f5a,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_60.jpg,400x,OSCC,51c49658081752d6c9be13866d1bc592,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_61.jpg,400x,OSCC,9242f7b39ce14260f77fd04ac14f8025,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_63.jpg,400x,OSCC,acafa770a00fa9e3bd0e0491ef81f3bc,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_64.jpg,400x,OSCC,b19213a9308fb8e152a5abd8b2587b51,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_65.jpg,400x,OSCC,ca5c42748fdd56cf67d5749e23875a8f,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_66.jpg,400x,OSCC,6a680793cd62ae32f17d01f415e442e1,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_67.jpg,400x,OSCC,ccca89774f21eb6f0360700ff3286cef,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_68.jpg,400x,OSCC,2367199dbb5bbb521d968d964ceb3cf1,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_69.jpg,400x,OSCC,52170316aaf20d57dec464136f829045,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_7.jpg,400x,OSCC,964e899cbbca07ad83133c0d518bf954,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_70.jpg,400x,OSCC,0ae31c70bed86c7c3e6b1a5cad094cd0,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_71.jpg,400x,OSCC,c0ce23044ccf433eaf0e2f208ff09a6b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_74.jpg,400x,OSCC,6f15ac9ebc86baa0f9a5d227cc38147a,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_75.jpg,400x,OSCC,0e185c6d6af5ea127a7c6da75fd4d883,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_76.jpg,400x,OSCC,e39bd6c556b5ce0ac322f7d8adfc71fa,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_77.jpg,400x,OSCC,5b75b2759161d05a886d60562eb531f7,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_78.jpg,400x,OSCC,20c3a37d9dfc2552c7955463c4e72daa,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_79.jpg,400x,OSCC,9be86a42d232860e400c01932d5d7fdd,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_80.jpg,400x,OSCC,2c1d291c633a5869a3cd1605d3de6549,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_81.jpg,400x,OSCC,be77b04e4c4edf0b8e7f743f8694f73b,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_82.jpg,400x,OSCC,37439722fe37a86254137ee37da7b4d2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_83.jpg,400x,OSCC,359e2a1155eda042b8ca4f1f76325aa2,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_84.jpg,400x,OSCC,8c811a9e17ff66aaad835da5c2324f09,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_85.jpg,400x,OSCC,0429b83bf92ed0913d4be1f46819f9ac,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_86.jpg,400x,OSCC,9be81ef6c60c893e2cca69005c159f10,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_87.jpg,400x,OSCC,813cff9ed7654bafda6f45ef81cc0970,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_88.jpg,400x,OSCC,0f05b3a5f8a0e38f8fb0c886ce007a25,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_89.jpg,400x,OSCC,74fa3c82a5aaac4d1fcc0fc287f36d03,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_9.jpg,400x,OSCC,dc2d6a03c2dc1799a7c26a69485d5f83,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_91.jpg,400x,OSCC,b6eef1fc49e930eda959443c0f38f1a7,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_92.jpg,400x,OSCC,1afb9bfca710f07689dc6a592308d1c4,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_93.jpg,400x,OSCC,66dbbc939b1552773bede27ca41d3782,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_97.jpg,400x,OSCC,1d8f78738402e6ab82b1d3bb849d1dc0,False,keep,train
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_99.jpg,400x,OSCC,e8ba8958184b5e58cf63b3fb415dffdb,False,keep,train
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_100.jpg,400x,Normal,23c18ae06da43f6fece26b85089efcbd,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_101.jpg,400x,Normal,386ca3aed2a5e1a5c2d518fde2edc5bb,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_104.jpg,400x,Normal,7897725e0435e788f1bb8036c11c4382,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_110.jpg,400x,Normal,8eebecf240c5b9c2fc13235dfb401679,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_113.jpg,400x,Normal,69f264d11908db54401248a982e6ec24,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_128.jpg,400x,Normal,e8225f37b5d90d7ed9a0cad58e3eba8f,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_15.jpg,400x,Normal,d983b0bbebc25f552397335906c38209,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_153.jpg,400x,Normal,b97b8b07a28d850566ae5601cf730f98,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_158.jpg,400x,Normal,49edc897424e622e28c58aa16af88dcb,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_165.jpg,400x,Normal,ea1af9e8be20a181ab7cac69fb6f66ea,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_167.jpg,400x,Normal,4b0d9c9d82961516693f5adf24274a34,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_17.jpg,400x,Normal,cda4583b3cc6853e40e28d8f042d7b8f,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_173.jpg,400x,Normal,046de73f6e4d62c298a6e5ed7406afd0,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_174.jpg,400x,Normal,76e2d41b339973a542c7649109aa8df3,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_24.jpg,400x,Normal,3484ae8db416e6b9d5fa73c7b357d706,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_28.jpg,400x,Normal,0611446bfdc44644802553a984702a5b,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_3.jpg,400x,Normal,5a7a78bc88dd538127a46f081779d374,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_42.jpg,400x,Normal,fa0a581053afdda6f528baa1d4cef53b,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_46.jpg,400x,Normal,a05d4f22c5762b6dffacc1ab3870c0d4,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_53.jpg,400x,Normal,fdb825888aa9fb1548bb39bd0516cd24,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_54.jpg,400x,Normal,d462f11b0ba8a680a85afabb3546bf75,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_64.jpg,400x,Normal,7c50a1084c69771c688ab74458f66c01,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_67.jpg,400x,Normal,9b5cd37c25a8ef53276214a20fbf676f,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_79.jpg,400x,Normal,8f8194aac94863b16037ce3f43cc0fae,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_83.jpg,400x,Normal,f3c01a0c02b3e249eb8b286bbe922cda,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_85.jpg,400x,Normal,f5df8b4b012d8f70b128955e73f0f045,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_89.jpg,400x,Normal,2a3b1574d1cbeae37eea87f50ffc3b22,False,keep,val
-data/raw/rahman_v2/Second Set/400x Normal Oral Cavity Histopathological Images/Normal_400x_93.jpg,400x,Normal,26ad0ae2aae791b37517393969915826,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_1.jpg,400x,OSCC,1c2b517442fa4bf247e10368b5ad9e00,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_108.jpg,400x,OSCC,ed3ad9254346f0243312ecab10a52cab,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_11.jpg,400x,OSCC,d02ac96430d24c4180888eed2b937190,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_120.jpg,400x,OSCC,199c28670acf3065815cd2cc9063ad18,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_131.jpg,400x,OSCC,3e3a4270aa5fa8b3740e18de9e2165a3,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_132.jpg,400x,OSCC,ac4426b3ec75d488c407f96c2341954e,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_139.jpg,400x,OSCC,37a12493b8900c9f4fdd01924513baa2,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_142.jpg,400x,OSCC,7e5697748ad42bbb66815f48f339de18,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_146.jpg,400x,OSCC,8ce089de6ea1a1ed4239bb629fb44efe,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_152.jpg,400x,OSCC,13410930bb1a08a26c4bd6d5bad534ac,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_160.jpg,400x,OSCC,84d56aee7a6d32289411f095862c27cd,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_195.jpg,400x,OSCC,671467d130814ca4b9ccb69831f1967c,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_205.jpg,400x,OSCC,59f30720b12d7160f89e265bec10d96d,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_209.jpg,400x,OSCC,6722f9db5eab9b5ef96272c665784863,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_210.jpg,400x,OSCC,c2ef41d87a323b30469292cbfe45fbda,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_225.jpg,400x,OSCC,3ba0dfb94e62a12f08323359ede685d7,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_229.jpg,400x,OSCC,10d8213e5b137d2dd3d8b64c6aa1c51c,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_233.jpg,400x,OSCC,15c384de390822858c1325d8de2ff110,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_238.jpg,400x,OSCC,e1d394f93a3205b1c0f07e46aaa153ee,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_239.jpg,400x,OSCC,67ffc790a14e718dbc83ba7ee6ad36d5,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_248.jpg,400x,OSCC,248be2bcfc350ff7d5271f7a2e090303,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_257.jpg,400x,OSCC,2e6e5bf9e41e17ace1a35a78a97945c5,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_261.jpg,400x,OSCC,c3de7ef317ad954ccfb031b5bc242b72,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_262.jpg,400x,OSCC,d0c0672b645f8fa48ffa333a055b180c,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_263.jpg,400x,OSCC,0245d0511ba045804f85f3956a694321,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_274.jpg,400x,OSCC,845fc8f7ff40ed7cd256d3fd07e480d2,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_281.jpg,400x,OSCC,34931f31a711ec5340cd45f114c7bd82,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_293.jpg,400x,OSCC,5156775dc953b966d56951169420640d,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_294.jpg,400x,OSCC,30cf14b350ea121cf76e90edb6ee2141,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_295.jpg,400x,OSCC,d0dabc191c7132b31dfb5455ca9ae94d,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_299.jpg,400x,OSCC,88363e0f1d9724a55c94030269bfdad9,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_307.jpg,400x,OSCC,fad28b283e488983c670565abc363d0d,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_313.jpg,400x,OSCC,54329a76439f386bfc595c175f99a2a0,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_315.jpg,400x,OSCC,da7ce8e5dfafc8705142797ada159f68,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_325.jpg,400x,OSCC,516aa4e70fa35f4ba31b5e4b3f336cf1,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_333.jpg,400x,OSCC,75ebca5350930e206cbe4f1d6a970407,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_344.jpg,400x,OSCC,8dd1455dbcb7d7a0c6a92796147f77dd,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_347.jpg,400x,OSCC,4bfbc8a3e41ad7cbb49340c070c3a2b1,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_354.jpg,400x,OSCC,93c91561bf8803bded8b1e1296b69963,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_36.jpg,400x,OSCC,8b30336547991a1e2a17e172ae57d906,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_381.jpg,400x,OSCC,e617d5cc809fabe5c3c8eb1640bbd84b,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_383.jpg,400x,OSCC,cc7e2111dcb4caa8f7a49fd50b46694e,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_384.jpg,400x,OSCC,c48fb36a5922758361246929722dc5e2,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_391.jpg,400x,OSCC,9855104f48919a6cfe8760f9f81ebc1f,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_392.jpg,400x,OSCC,1fb0959a015e6fc2e99981d1bdaeb7bc,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_396.jpg,400x,OSCC,4858eafaee205dcbb8758343d87abb99,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_399.jpg,400x,OSCC,21d66be2352b08528589063f77c585f5,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_403.jpg,400x,OSCC,f7c2eaafea98a80769342d4468df7685,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_407.jpg,400x,OSCC,abdf91e3c1dbe58ff6d5a18eaf7846d9,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_410.jpg,400x,OSCC,db352c02d5a4d88c6c05211c3631d47b,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_416.jpg,400x,OSCC,ef2640d57415d7063e2efa96d33e1ac7,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_42.jpg,400x,OSCC,a33300e10c5e80b0581df95d11a32995,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_427.jpg,400x,OSCC,b5199e9683e3f273d2eac872e8d0fee3,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_436.jpg,400x,OSCC,4e85fabb67e20847abd75f3ac6932412,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_444.jpg,400x,OSCC,422c94a29177151680d65ff69ef67359,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_453.jpg,400x,OSCC,4712880229efabf73cefafe92e50da44,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_464.jpg,400x,OSCC,7f6d85882962dd98970b5dc73b8373f3,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_466.jpg,400x,OSCC,f954edb71d0facbef563adfa2dc74245,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_469.jpg,400x,OSCC,324249e7564220256b9693c448a14010,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_470.jpg,400x,OSCC,4b187c381321d53d8fc43d15ce5d7368,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_481.jpg,400x,OSCC,3987392ddb27b9c5a17d96ef41d934c5,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_484.jpg,400x,OSCC,82bdbde7aa06ea73b155e167e7f991b3,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_486.jpg,400x,OSCC,4af271cb6fa62d2462d1a20e545055ad,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_487.jpg,400x,OSCC,d367a55420f68863b140e940357c29e7,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_49.jpg,400x,OSCC,036ba8b1c5379a063e43c04ec9abc952,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_5.jpg,400x,OSCC,0faaf00c955a3c48e0deea54186d3176,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_52.jpg,400x,OSCC,081036e7016af19608d3da1b56200b98,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_54.jpg,400x,OSCC,11b37658342ed7e46aa6b88a4ef8786e,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_58.jpg,400x,OSCC,4e9410ed93b4b6ec70f93691b172b6e2,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_62.jpg,400x,OSCC,0c709454d21868a718293383e28b4022,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_72.jpg,400x,OSCC,33d4b156695e04533c5118232cb77f75,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_73.jpg,400x,OSCC,073208888cb5f5cd981165c4d057130b,False,keep,val
-data/raw/rahman_v2/Second Set/400x OSCC Histopathological Images/OSCC_400x_95.jpg,400x,OSCC,ef4b9cf7b39f421ad022484f2bf1ee18,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_105.jpg,400x,Normal,0f0387f6e79de33af15ffae9ef757069,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_110.jpg,400x,Normal,8eebecf240c5b9c2fc13235dfb401679,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_117.jpg,400x,Normal,a6066f2829ecb99deb4b5dbcd1ff057a,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_132.jpg,400x,Normal,55d9cd24f398697965b94ef01e915cca,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_143.jpg,400x,Normal,5fab254de020306a43e3148787156956,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_144.jpg,400x,Normal,37e7876688a7574ccc0b0611007755d2,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_146.jpg,400x,Normal,ff160ec53306cd7db13c6d3550b57367,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_150.jpg,400x,Normal,5ad09132016a6940cbde5ab32ddfa430,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_163.jpg,400x,Normal,61e1e9dba3b668c3dbeb3d8bf3e5b0c5,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_164.jpg,400x,Normal,f129682cee0fbe0e82f2113b35cd7d94,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_171.jpg,400x,Normal,2aa09a47e3d36484cc193006450c0b5d,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_185.jpg,400x,Normal,e3f2bf922c3fc94a32aa4545ba54eaba,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_187.jpg,400x,Normal,2b3b2daf90e856299a5b87c7929f46ed,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_199.jpg,400x,Normal,e8a3821e88e2c9577309636bb6f10b62,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_3.jpg,400x,Normal,5a7a78bc88dd538127a46f081779d374,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_34.jpg,400x,Normal,af76387e410bf1370cbe0725921c24a3,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_41.jpg,400x,Normal,15f4f0e9013c5fd72c677ea120d6f33c,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_42.jpg,400x,Normal,fa0a581053afdda6f528baa1d4cef53b,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_43.jpg,400x,Normal,84a3cfa64b2cd731e934833c3c4ac1b3,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_7.jpg,400x,Normal,5bd359856f083c060eea78188aeec04b,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_72.jpg,400x,Normal,7fc38e9e58d70d6f13400afb0aeada6d,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_78.jpg,400x,Normal,a3fde15f3c707743d1d0bb3b68ca0f5a,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_85.jpg,400x,Normal,f5df8b4b012d8f70b128955e73f0f045,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_87.jpg,400x,Normal,521388d73568bb4959338ac087f9e28e,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_9.jpg,400x,Normal,240a4795d69c29b3b7405c521f261730,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_93.jpg,400x,Normal,26ad0ae2aae791b37517393969915826,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_96.jpg,400x,Normal,ccb1909f2edcce04d9b6244676b8f9e2,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_98.jpg,400x,Normal,ca0e010f8a9a81ff0a5972232ca7489a,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_99.jpg,400x,Normal,e063cb96bd270c9779799240c4ebf0ca,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_10.jpg,400x,OSCC,d854a6dcb0b5240c488686fc856120e8,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_106.jpg,400x,OSCC,0f6ed8d2909128207e4f4286dfa3e6d4,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_139.jpg,400x,OSCC,37a12493b8900c9f4fdd01924513baa2,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_140.jpg,400x,OSCC,9625a9d2acc578774493dc9c9bc45f04,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_152.jpg,400x,OSCC,13410930bb1a08a26c4bd6d5bad534ac,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_194.jpg,400x,OSCC,650957c0ae2eeedf3e10ff517475a55e,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_195.jpg,400x,OSCC,671467d130814ca4b9ccb69831f1967c,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_197.jpg,400x,OSCC,f4c12f3a9dc290a63149a73044547322,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_2.jpg,400x,OSCC,4fa6e4cc0663d3fb25c7b3177941afd6,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_21.jpg,400x,OSCC,89f9f5381c55966afd4864ef464c1e93,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_213.jpg,400x,OSCC,63ca996e803bf922c61303e8fa3f900a,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_217.jpg,400x,OSCC,538b68f9a43a2742ef2f594f4ddbbc12,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_219.jpg,400x,OSCC,d3cd5a557ca3230036fba49bc5a00101,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_220.jpg,400x,OSCC,a31a0470bc667b814b8fa5cf5a0242c5,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_221.jpg,400x,OSCC,60fa5c604be54c1d7e1d162fb4476465,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_238.jpg,400x,OSCC,e1d394f93a3205b1c0f07e46aaa153ee,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_239.jpg,400x,OSCC,67ffc790a14e718dbc83ba7ee6ad36d5,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_242.jpg,400x,OSCC,a86d9049a6ca1d3567913463a6ca50ca,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_243.jpg,400x,OSCC,de2b28dea6aaedede9f7c77df407e3bd,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_248.jpg,400x,OSCC,248be2bcfc350ff7d5271f7a2e090303,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_25.jpg,400x,OSCC,384a12ee4f4bc8b77bb9a0f45705a047,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_250.jpg,400x,OSCC,88fae4d1d240411cef33a5f5445d9977,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_252.jpg,400x,OSCC,b0aa09d1573cd2a2e84532cf96b4231c,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_258.jpg,400x,OSCC,0f1f9d62aa6ff657e723534614075666,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_260.jpg,400x,OSCC,a1ab4c5d197d799a95616803989d057b,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_264.jpg,400x,OSCC,144cd54a7ec1b92b32d402140160a8de,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_271.jpg,400x,OSCC,e47f36a84d4b8f061351f5b8acac515c,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_274.jpg,400x,OSCC,845fc8f7ff40ed7cd256d3fd07e480d2,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_284.jpg,400x,OSCC,d2bdf76f28ebe8de5cd4f8e5654a9333,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_285.jpg,400x,OSCC,595ece91125f9d87643b3afd7086ae82,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_303.jpg,400x,OSCC,be20eccbe7591f75688367b77cfe9d15,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_307.jpg,400x,OSCC,fad28b283e488983c670565abc363d0d,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_309.jpg,400x,OSCC,dc155789015440b0aab5f0f6dd7b0057,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_312.jpg,400x,OSCC,050ed3a56869c43ec9b77f7015b47d1c,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_32.jpg,400x,OSCC,51cb77469bbd62a904c64ba47111afed,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_338.jpg,400x,OSCC,432b52ba1891090440f5113ebaeedbd7,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_346.jpg,400x,OSCC,dc0c320b5acf643d6d03cb3d04fe0a3d,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_349.jpg,400x,OSCC,87205697ec0b4101c29711842c3eb21b,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_360.jpg,400x,OSCC,b4a83b61de405f48f7a2cc871bd10fdd,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_363.jpg,400x,OSCC,8fc378041c191b11680b00c23c2f41e5,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_366.jpg,400x,OSCC,505ca766be4ef4910df36fc16b343b34,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_377.jpg,400x,OSCC,3eaf5d9b0a44ef09f6a70f299c4d7918,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_400.jpg,400x,OSCC,f92d808f3d5e1fe064e96defd0ead527,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_401.jpg,400x,OSCC,a8fab33ed8bf4d5a92ccbc7c35f81aa2,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_414.jpg,400x,OSCC,9e2d7df88ad9dca4ab6711b9eb6a20e4,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_417.jpg,400x,OSCC,6af19866f0f920c8662b2f34289e43ef,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_422.jpg,400x,OSCC,a3ba399b3a416b3a098bb64467e4bf58,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_425.jpg,400x,OSCC,e0fd775db8389932320527bb7c73de3d,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_432.jpg,400x,OSCC,7145e09b788726e2a1cde359089fd105,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_434.jpg,400x,OSCC,00125ae6e4c6d6cc5e98861e54c78ec5,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_440.jpg,400x,OSCC,e11f8f1704abf6d8b147ac9de96c58f4,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_461.jpg,400x,OSCC,4788882372cd288d709d13e0457bc6fa,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_462.jpg,400x,OSCC,bf912b1dd8c398ca1e3d9042b62fb063,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_47.jpg,400x,OSCC,56940858213638d3c58bfeca4deecab4,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_471.jpg,400x,OSCC,93f2263204080a581ceba6f21ca57220,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_474.jpg,400x,OSCC,cf518358a4d5095f85579d7bece0811b,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_485.jpg,400x,OSCC,77121837062277712e3f23068dae540d,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_486.jpg,400x,OSCC,4af271cb6fa62d2462d1a20e545055ad,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_488.jpg,400x,OSCC,87b81865d554f45c5545723692a19b66,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_491.jpg,400x,OSCC,da7faa6a24265713b2f2f67411cf1c96,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_492.jpg,400x,OSCC,0f735dc155f66de0d06ec9497f6feea0,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_495.jpg,400x,OSCC,c856bea733e7f7ec7ab0c064f5e5014f,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_5.jpg,400x,OSCC,0faaf00c955a3c48e0deea54186d3176,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_51.jpg,400x,OSCC,3ae8ae4ddb89ce323147c54e4c874690,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_56.jpg,400x,OSCC,527f509845940120460521cd548782c4,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_57.jpg,400x,OSCC,c4616c8d8c1cdeaae251090ef56bc46f,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_59.jpg,400x,OSCC,3caa8806973021dffed2f27d2572ccd6,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_61.jpg,400x,OSCC,9242f7b39ce14260f77fd04ac14f8025,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_74.jpg,400x,OSCC,6f15ac9ebc86baa0f9a5d227cc38147a,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_87.jpg,400x,OSCC,813cff9ed7654bafda6f45ef81cc0970,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_88.jpg,400x,OSCC,0f05b3a5f8a0e38f8fb0c886ce007a25,False,keep,test
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_91.jpg,400x,OSCC,b6eef1fc49e930eda959443c0f38f1a7,False,keep,test
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_1.jpg,400x,Normal,3e9db654d35cf3e9885cf39ebcc9035e,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_100.jpg,400x,Normal,23c18ae06da43f6fece26b85089efcbd,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_101.jpg,400x,Normal,386ca3aed2a5e1a5c2d518fde2edc5bb,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_102.jpg,400x,Normal,cbe2b95f8a63909d1182af74fcfc4303,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_103.jpg,400x,Normal,b41cbcb3ab0fb8d70eb4b6fcd72dc3eb,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_104.jpg,400x,Normal,7897725e0435e788f1bb8036c11c4382,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_107.jpg,400x,Normal,00694a3341b55056af3ba4a89d4d376b,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_108.jpg,400x,Normal,36f5411a8001fa0cfcd1f10e9c944dd6,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_109.jpg,400x,Normal,d2f263fbb90f0d311486b90fa31bb051,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_11.jpg,400x,Normal,8581b72bde21399c798e887500e4cdfa,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_112.jpg,400x,Normal,3c35a12c9760e641e58349de5b483b8a,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_113.jpg,400x,Normal,69f264d11908db54401248a982e6ec24,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_115.jpg,400x,Normal,f66888aade8047371e14e865ed40908c,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_116.jpg,400x,Normal,ca6fd344ffaca97c735958aacd99d4b0,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_119.jpg,400x,Normal,5090ce6bf8358989f75a15171a2df3af,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_12.jpg,400x,Normal,e690ae07d5129648d3732c8bf4aadf5b,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_120.jpg,400x,Normal,ac62606287ff70f97413487c49b744ff,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_121.jpg,400x,Normal,02a8ceda0a7635c466aa7ae9a80f83e3,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_122.jpg,400x,Normal,8874932051ee0ee7994fa8fd06afb39f,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_123.jpg,400x,Normal,4e5c334e211ee20b012357dac43e5441,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_124.jpg,400x,Normal,d1e7df5acece21e425eb027e49232aa1,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_125.jpg,400x,Normal,ef4d8410027d2387e7af191d8ee70094,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_126.jpg,400x,Normal,0dc0638bc33072ad9bf9801d08d90a69,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_127.jpg,400x,Normal,7a2bb4b852e0b1e14713831be3b36d10,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_128.jpg,400x,Normal,e8225f37b5d90d7ed9a0cad58e3eba8f,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_129.jpg,400x,Normal,506d27fee4762e5f932db62f4e92c087,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_130.jpg,400x,Normal,fa7f8446516e119a110b0b5fd4761dbc,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_131.jpg,400x,Normal,669dbc5c6882dac3c608fd47573e41db,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_133.jpg,400x,Normal,dd4a91fcce3266f509850236f16d139d,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_134.jpg,400x,Normal,f872edfbddee524786c976ce3b7fb74c,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_135.jpg,400x,Normal,e48e388895351b4cd649a9a28143fb65,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_136.jpg,400x,Normal,2314057681c964dcdabdad4d63a3fe36,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_137.jpg,400x,Normal,c2a8510cd9c85f930bb9d45227d9e813,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_138.jpg,400x,Normal,c0690890ad5cf5f3f2324c26b0330931,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_139.jpg,400x,Normal,b3c2269c2fe44cad73f4b498442d61bd,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_14.jpg,400x,Normal,078c8f13f2b5cbc95f0853032b13d661,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_140.jpg,400x,Normal,b47654425ab88dbd8f227db3ea238a43,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_141.jpg,400x,Normal,0aec280909c1927f5bc50ba5fcf0e4da,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_145.jpg,400x,Normal,25ae657353e98a39c6becb4b3a8d4693,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_147.jpg,400x,Normal,c51dead9b502da515651754a7e2addb8,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_149.jpg,400x,Normal,3ba556b72aa6ae2d00f5d7bf0bc0ba18,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_15.jpg,400x,Normal,d983b0bbebc25f552397335906c38209,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_153.jpg,400x,Normal,b97b8b07a28d850566ae5601cf730f98,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_154.jpg,400x,Normal,9df60915406fb5f443a079d6c0b47fc4,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_155.jpg,400x,Normal,eddd999d3c3563bf07b1cd84e037e881,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_157.jpg,400x,Normal,b46039025330cd2cd3e0900cc2bf4276,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_158.jpg,400x,Normal,49edc897424e622e28c58aa16af88dcb,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_159.jpg,400x,Normal,83b2f482067cc2ba5828716176f07765,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_16.jpg,400x,Normal,c324b6c802f8025774813254106e3668,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_160.jpg,400x,Normal,040f0c9b9e9569230f992b2686ade0c4,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_161.jpg,400x,Normal,c048a1654b27d397794f5285d3b380dc,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_162.jpg,400x,Normal,c05b416a38f2dc7f5f8ba2c2e406df34,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_165.jpg,400x,Normal,ea1af9e8be20a181ab7cac69fb6f66ea,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_167.jpg,400x,Normal,4b0d9c9d82961516693f5adf24274a34,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_168.jpg,400x,Normal,c4023e72d89c8ae2f7ebb19fbe5fc3dc,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_169.jpg,400x,Normal,b157724236148bd11c940821bb6a0c5f,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_17.jpg,400x,Normal,cda4583b3cc6853e40e28d8f042d7b8f,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_170.jpg,400x,Normal,964c0159d5d19d8d6042032f90632289,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_172.jpg,400x,Normal,2258884f2da7ba43f9c532f34aa06155,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_173.jpg,400x,Normal,046de73f6e4d62c298a6e5ed7406afd0,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_175.jpg,400x,Normal,d9fcb47af0dc8e4fdbff2a5d3e592a90,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_18.jpg,400x,Normal,9aeb29bce5d719f4107cba82c74e6612,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_184.jpg,400x,Normal,6d6eb9937d6ada7d482a4c40839b3c35,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_188.jpg,400x,Normal,97d3c0291e18646ae0df6ae1172095ee,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_190.jpg,400x,Normal,b63d613b803e8aa6c4a06a457909a2ea,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_191.jpg,400x,Normal,747aab2a7e9543b68b23bfda72d72dde,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_192.jpg,400x,Normal,9440759e356f0230001e25fa967ac5e9,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_193.jpg,400x,Normal,bdaa2302bc67770c8f7e68b78d32824a,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_194.jpg,400x,Normal,20f5934f86951689a238a0b15b48506d,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_195.jpg,400x,Normal,6bbf628eb4854893038888d2a508fb51,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_197.jpg,400x,Normal,d060e9f3e43e8e2093189f2b74af571b,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_198.jpg,400x,Normal,3968ff3ab7465c747764a20cf040c0a4,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_20.jpg,400x,Normal,10ea2809cc4095f583097f9305db7f23,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_200.jpg,400x,Normal,6c3d00a4c88ae52abb2209fd4196d8ac,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_22.jpg,400x,Normal,0c8df0cad01aff19654170155d68e519,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_23.jpg,400x,Normal,42b8bec4b18861008ef3708d1b0495eb,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_25.jpg,400x,Normal,54921aa50f5158b805d9cd8e8998fe49,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_26.jpg,400x,Normal,840ff7200a780887786e1bcbc01b418a,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_27.jpg,400x,Normal,3b2799899bf14980defda9ac485e1104,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_28.jpg,400x,Normal,0611446bfdc44644802553a984702a5b,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_29.jpg,400x,Normal,528b532b0470efbbe9b3dcdd27f0281d,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_30.jpg,400x,Normal,83fece96e9b75203cc496fc1471cc2c6,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_31.jpg,400x,Normal,3d5edad590ef43cad19641b779740f61,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_32.jpg,400x,Normal,9d9283fe7a70dcdfac8663920fee8e11,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_33.jpg,400x,Normal,1c66f85f6463c485cd11063af96562e8,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_35.jpg,400x,Normal,ae2e7d45f623df5c70061b3626ce925e,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_36.jpg,400x,Normal,e100248bf26f1de23bbbf4862c8dcaaa,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_37.jpg,400x,Normal,527769be305bd8d1c0185d713300cc67,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_38.jpg,400x,Normal,949a4ee7b7776ff11d8dca4171b0cc22,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_39.jpg,400x,Normal,a976d48508bc14040a5ed3f3dbda3b3c,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_4.jpg,400x,Normal,dff0c760699d497b3eb810a0d21b7fa8,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_40.jpg,400x,Normal,04d5f8ee7efdf6c076c6b74a0c6f4d01,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_44.jpg,400x,Normal,017017a325aca1c1a538c1e74b6ff336,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_45.jpg,400x,Normal,08ce74e6580aa24f7b1cf4d301d97ccd,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_47.jpg,400x,Normal,20ea135002052f4a2fdb288d89692de5,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_48.jpg,400x,Normal,827f3a2561309c4333d712d8cec50dc0,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_49.jpg,400x,Normal,a6f42cc87115b76ae5ce2dd798d8e3a7,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_5.jpg,400x,Normal,f6b34fa9536edae716209f36a1af3f0d,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_50.jpg,400x,Normal,61b4faf02f244c3648d07bc80943b31f,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_51.jpg,400x,Normal,d0714126cd166437ecb6249ae128e2a8,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_52.jpg,400x,Normal,bb88bd51a9c0abb44c4aaddda7c54fb7,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_53.jpg,400x,Normal,fdb825888aa9fb1548bb39bd0516cd24,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_54.jpg,400x,Normal,d462f11b0ba8a680a85afabb3546bf75,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_55.jpg,400x,Normal,a3a46f29d6eb92f02d6b02d2ee3be9a6,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_56.jpg,400x,Normal,3c8c326348a49bf5a0298ce9339cbf40,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_6.jpg,400x,Normal,a3abd43986a5457a99ab98afbfbf6ec0,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_60.jpg,400x,Normal,5912c6d069cb8e19d9a9f73e01590b5a,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_61.jpg,400x,Normal,499b053780ac295d635d38b5297e3832,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_63.jpg,400x,Normal,4c0cc72795fa850d374a3f40146adc6a,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_65.jpg,400x,Normal,f2fd24083e5df73bf1e389b7d9ded089,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_66.jpg,400x,Normal,d9185b3cd9538a42fd2fb2f872df13d7,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_67.jpg,400x,Normal,9b5cd37c25a8ef53276214a20fbf676f,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_68.jpg,400x,Normal,b8dc46c393ebb10b43984996b377a056,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_69.jpg,400x,Normal,67b83f1af66b470ca9a53588e69fbd29,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_71.jpg,400x,Normal,3000770f39f12b3901fe460c5020d65c,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_73.jpg,400x,Normal,651b8c55eb373cad593c3848ef826743,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_75.jpg,400x,Normal,b6bf27eb43960e90d59d37105a208898,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_76.jpg,400x,Normal,a8e8550b13e3bfe40ce64ebc4dab88e5,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_77.jpg,400x,Normal,3c6071316d7a9265098638240377be9e,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_8.jpg,400x,Normal,35dbf040c61e32607ee747c84ab3e49f,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_80.jpg,400x,Normal,09b2f4951d332a5ae2bcfa11218fb1d6,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_81.jpg,400x,Normal,3313933f6b213dd7527bad38e5706818,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_82.jpg,400x,Normal,f07ca4006465dbda373947c731f7775c,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_84.jpg,400x,Normal,56003430ae4766ea62ff56b705ae5258,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_86.jpg,400x,Normal,2875bb5c15bbe99d6883f5e24ea148ab,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_88.jpg,400x,Normal,5f200ad932bb27f408163304b3e7004f,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_89.jpg,400x,Normal,2a3b1574d1cbeae37eea87f50ffc3b22,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_90.jpg,400x,Normal,b3d5d233e8964a0b758b3013ba19a870,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_91.jpg,400x,Normal,8eef58f1f8c6a1eb935da4f8da88cb5b,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_92.jpg,400x,Normal,1c78beb953d04238f988d9db51e76d22,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_94.jpg,400x,Normal,95dadab2dfd3c6873209939993e57573,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_95.jpg,400x,Normal,29b1a504fac694b5c62900495e7ac2bb,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_97.jpg,400x,Normal,af35edace7000a2590d9de2630cb673d,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_1.jpg,400x,OSCC,1c2b517442fa4bf247e10368b5ad9e00,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_100.jpg,400x,OSCC,0720897beee2ae280aa8df6d98c01f8e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_102.jpg,400x,OSCC,3113737a6838ac28b95f2671ee72955e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_103.jpg,400x,OSCC,60d1a0308a101aed80fddcbccc46b0ee,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_104.jpg,400x,OSCC,1eb65473e6cfa05d05de0fa6b7c0af30,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_105.jpg,400x,OSCC,992dbcd0b06aeefa08c175ea4a481253,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_107.jpg,400x,OSCC,2757e90cca12f844460ee644445c4424,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_108.jpg,400x,OSCC,ed3ad9254346f0243312ecab10a52cab,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_109.jpg,400x,OSCC,b26c4d11b90c4d0066cc9ab321fd0c3f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_11.jpg,400x,OSCC,d02ac96430d24c4180888eed2b937190,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_110.jpg,400x,OSCC,eafc315f52362ef146412632d3ecd2e2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_119.jpg,400x,OSCC,79ad9fdc28ea060f14789e690a55631d,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_12.jpg,400x,OSCC,1774bde0eebc886d26cc59bd2e7b7430,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_120.jpg,400x,OSCC,199c28670acf3065815cd2cc9063ad18,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_121.jpg,400x,OSCC,d809b1367f4f797f0e7c559fdd7b829b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_122.jpg,400x,OSCC,7b36798196747efa3d23f77a1838a5d9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_123.jpg,400x,OSCC,599aa60c14f8aa8b779febde0e700f01,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_124.jpg,400x,OSCC,6e90717cd8e23552f41d50ae9e9d2142,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_126.jpg,400x,OSCC,ac191d8aa66efcc245147dad133e4eb2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_127.jpg,400x,OSCC,11369d070e08ae05fd15afd4af05501e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_128.jpg,400x,OSCC,494e7c9702380dc52c5ac92c11cc8c34,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_129.jpg,400x,OSCC,d1904a110a963f839878fb00eaadf192,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_130.jpg,400x,OSCC,62983bbbc2137d3070e50a1e65ee3e4e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_131.jpg,400x,OSCC,3e3a4270aa5fa8b3740e18de9e2165a3,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_132.jpg,400x,OSCC,ac4426b3ec75d488c407f96c2341954e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_133.jpg,400x,OSCC,44ed1af70cd342872e3c514d7cb36f53,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_134.jpg,400x,OSCC,e1777697bae9338f0ef6d645269a15c9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_136.jpg,400x,OSCC,88b96b3807e081d24c269cb34f197f32,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_137.jpg,400x,OSCC,05a1ae5a676df14a04f5cecec843bdfe,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_138.jpg,400x,OSCC,bd790becad7f90e997fb2227b8587c89,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_141.jpg,400x,OSCC,197df4355c8ab1fb077850ca8af5b1b2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_142.jpg,400x,OSCC,7e5697748ad42bbb66815f48f339de18,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_143.jpg,400x,OSCC,56ec0911090e818195617c44c9fbb3fe,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_144.jpg,400x,OSCC,28de14d6c298ff629b9a35d0cf49627e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_145.jpg,400x,OSCC,e313af475155709dabec8eb1380b92da,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_146.jpg,400x,OSCC,8ce089de6ea1a1ed4239bb629fb44efe,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_147.jpg,400x,OSCC,7f730c19f097fb1f0b73d31be127a49e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_148.jpg,400x,OSCC,521459f31dd95788ad4214065c631056,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_149.jpg,400x,OSCC,b91234c7c29def2eedb34b0b7aadc8fd,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_15.jpg,400x,OSCC,dec24c428117c6cd5277fde65c9ef95b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_150.jpg,400x,OSCC,393be835c5dd45485049b35dfbff9786,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_155.jpg,400x,OSCC,0f0cb6aabc2d523402e4b3ac0cbea053,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_156.jpg,400x,OSCC,bed9087a2cbb1c26964a189939deae5b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_157.jpg,400x,OSCC,d46be82fd73824955a890f794f13d35e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_158.jpg,400x,OSCC,85a5fda362718d9238a8b867d38083b4,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_159.jpg,400x,OSCC,ed4da381003a520c33d281156c5038b9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_160.jpg,400x,OSCC,84d56aee7a6d32289411f095862c27cd,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_161.jpg,400x,OSCC,75ee4cc2262c71b7719f41cc75815fdb,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_162.jpg,400x,OSCC,10f1443ea5f8eb9677993fb540d8bd01,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_163.jpg,400x,OSCC,0ffc37feb32d38f27aa60bfa547e64f5,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_164.jpg,400x,OSCC,b0533f8b3b8b461cc33916f40922efe1,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_165.jpg,400x,OSCC,171870f488eb95dd84a0451589328f2a,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_166.jpg,400x,OSCC,29673a4a4ba8c52fe43457c31c81b217,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_168.jpg,400x,OSCC,e2e211f305083206b48cdd0d825a7f9b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_169.jpg,400x,OSCC,f19f3588e56457d2bf61c6e7cf0bf14f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_17.jpg,400x,OSCC,533d28d666513cedf0027eb9b0b75a38,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_170.jpg,400x,OSCC,367fd43c4bbd6937e08c4e680321554f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_171.jpg,400x,OSCC,203519e88ab29ba1a0a01e8f135f5c47,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_172.jpg,400x,OSCC,610dee779e316decc1995339c092ec5b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_174.jpg,400x,OSCC,cffe5b49b573f40695709c212193b589,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_175.jpg,400x,OSCC,63dd97de65c4ef2795f7520a92c9e868,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_176.jpg,400x,OSCC,f393ad2498080fa10c2da92cc3206aab,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_177.jpg,400x,OSCC,11d01341a3174dee88c4f056db7edafd,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_178.jpg,400x,OSCC,b28fc8f3d8ca63b1b7e6ed6ed7958642,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_18.jpg,400x,OSCC,5535c1de305df1f55c8f2f920c6f64d5,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_180.jpg,400x,OSCC,6dc1aff3678b60bda1945ec2431f7b55,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_181.jpg,400x,OSCC,d6385af4e7715e01a9a7d50dc8c45847,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_182.jpg,400x,OSCC,c08e48a5db07c1f560da5c2186346d49,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_183.jpg,400x,OSCC,1b1d373fa82f49fdf3da073869a1d5c9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_184.jpg,400x,OSCC,1d86a627919c05a96777f24c59e16003,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_185.jpg,400x,OSCC,5a695e04b48a4ce03e02ba327022473f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_186.jpg,400x,OSCC,fd97343dccb437553f58229f563c8cd1,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_187.jpg,400x,OSCC,93e3773bb4a91b078c468c00054a9de4,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_188.jpg,400x,OSCC,70ae31f208ade3debd995f44bedfe2e9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_189.jpg,400x,OSCC,8cb10af50eac3a0394affda921495c3f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_19.jpg,400x,OSCC,babed20f0ccf0a525a4e57c5dfa1fc55,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_190.jpg,400x,OSCC,271d165e0f4ac8aec39b4641e2d948e2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_191.jpg,400x,OSCC,7c5a50e29add8ee8c67a9f7a9b83b34b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_192.jpg,400x,OSCC,7b467025fdd840175e049b94774c2b5e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_196.jpg,400x,OSCC,c0399bb07f422f5dc03d3c24b08d9ce6,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_198.jpg,400x,OSCC,89c92ea08dbc3bdc65c0e5168ef31b63,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_199.jpg,400x,OSCC,b971edb1c9ecf74e649ca990433c5c98,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_20.jpg,400x,OSCC,c2acb1e10a97fd62ab5d930e570c8c55,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_200.jpg,400x,OSCC,1b27569172e982f4a55a6ba1bdaa22c9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_201.jpg,400x,OSCC,bedfb7e0210c0cf1b8d64a7526640d26,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_202.jpg,400x,OSCC,ad65c3c8e4ef525b260121669bfc5ea9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_203.jpg,400x,OSCC,6569f598f377be8f88f4a5542861c905,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_204.jpg,400x,OSCC,4d4b28ae165c8fd92dec8b2a1f7e23c4,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_205.jpg,400x,OSCC,59f30720b12d7160f89e265bec10d96d,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_208.jpg,400x,OSCC,dd3b0ad0828e434a79dc671a350eb89b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_209.jpg,400x,OSCC,6722f9db5eab9b5ef96272c665784863,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_210.jpg,400x,OSCC,c2ef41d87a323b30469292cbfe45fbda,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_211.jpg,400x,OSCC,3632e49ea6ce230487b3b6be04e8b9a6,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_212.jpg,400x,OSCC,3c10b026d36761b17513977dcf853308,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_214.jpg,400x,OSCC,6b94f21066737e6cb51db5d488038d96,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_215.jpg,400x,OSCC,a07406b1ead64d4b2fe76d36fbc479c7,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_218.jpg,400x,OSCC,dae792a946e6590d786443c3e56a2e4e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_22.jpg,400x,OSCC,0a2449b11ebb68e070646a1117bb5227,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_224.jpg,400x,OSCC,c5824dbdbb00ca999f568dc759b808d3,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_225.jpg,400x,OSCC,3ba0dfb94e62a12f08323359ede685d7,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_226.jpg,400x,OSCC,f5ddb0e6a887d7a97520eec8d241ecae,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_228.jpg,400x,OSCC,18284c724ae0413fc30b25f40fbb86ad,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_229.jpg,400x,OSCC,10d8213e5b137d2dd3d8b64c6aa1c51c,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_23.jpg,400x,OSCC,12db014bea78a00edd29f3a3348a009b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_230.jpg,400x,OSCC,220425b86d3a864cefdf4f53e85db516,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_232.jpg,400x,OSCC,7fb4367eb5ce1a834b22fb1979e39806,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_233.jpg,400x,OSCC,15c384de390822858c1325d8de2ff110,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_234.jpg,400x,OSCC,0d3fff8032aa98245436bea71324cde1,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_236.jpg,400x,OSCC,c3b8ca4202c8b1e0e74dc43b3867d61a,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_237.jpg,400x,OSCC,4441da300f4b1a74764b8dfbe4a14389,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_24.jpg,400x,OSCC,c859e10dc9806193640a020bb1d8928e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_240.jpg,400x,OSCC,e20ca936cfce2a5387e5a9ad70612449,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_244.jpg,400x,OSCC,131474040fc24c8ec423dfa788800ab8,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_245.jpg,400x,OSCC,cbf1a9a30341c14a5d5be05248da65c6,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_246.jpg,400x,OSCC,a261892284ddee3b648da60a82fb0261,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_247.jpg,400x,OSCC,62d2f4421a8e9598b3e7b0f9815090ea,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_249.jpg,400x,OSCC,21eb831a20a03e9e283d61032a09ff17,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_251.jpg,400x,OSCC,f1b65e6a9d2d4a928b35380e18390178,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_253.jpg,400x,OSCC,920351bcf80d44e242ad1da219f1092a,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_254.jpg,400x,OSCC,8682e6018a8fb19055e5c495e44848c3,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_255.jpg,400x,OSCC,6b39ef36c173b99aa4cfd211876ef251,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_256.jpg,400x,OSCC,1d95304abfb6a66ac74b34ea92dfd87f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_257.jpg,400x,OSCC,2e6e5bf9e41e17ace1a35a78a97945c5,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_259.jpg,400x,OSCC,635f5ee18cc19bef61039a5c87b10d93,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_26.jpg,400x,OSCC,02be588f86a72fb99190e48929aea18e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_261.jpg,400x,OSCC,c3de7ef317ad954ccfb031b5bc242b72,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_262.jpg,400x,OSCC,d0c0672b645f8fa48ffa333a055b180c,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_263.jpg,400x,OSCC,0245d0511ba045804f85f3956a694321,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_265.jpg,400x,OSCC,2727cd65cd998b9cad070a70b6543c88,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_266.jpg,400x,OSCC,844affc3bfcaf6883af31ee9cf9b59d4,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_267.jpg,400x,OSCC,47db48d41510bf14cf618dc220d23d44,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_268.jpg,400x,OSCC,9b0c25b6178f7c3e4335ae066f9c58ae,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_269.jpg,400x,OSCC,4fef551dce31b5290ce17985a1f01c81,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_27.jpg,400x,OSCC,2d8b11ba5d2edca8d8fb581fab0081ff,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_270.jpg,400x,OSCC,3a01d4d62bc0445791fd83235dbab3ae,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_272.jpg,400x,OSCC,f71449500f9f57cbb863a4e286e1e6f9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_273.jpg,400x,OSCC,b07950fd1073507fc9cd4f18e0379707,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_275.jpg,400x,OSCC,5f39445e1da6d859a06c6cb8b39249e9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_276.jpg,400x,OSCC,6a4971c24cac5f19c0e2cd9ad05eadf2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_277.jpg,400x,OSCC,3f37e5b611df39ec641f25889b63dac3,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_278.jpg,400x,OSCC,eebdcacf774cc9248bb55a7b3e9134bf,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_279.jpg,400x,OSCC,b8d78e823a43379ce96a3393cd10d457,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_28.jpg,400x,OSCC,a5fbb2de2406a377023c2c0cb395eadf,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_282.jpg,400x,OSCC,abedf0433672f12c8597c12c6b6792dd,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_283.jpg,400x,OSCC,f69800f575fe39eeefc076c2a1a1b838,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_286.jpg,400x,OSCC,1e99074ef94e33a7b749ff12edef1831,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_288.jpg,400x,OSCC,11f9b21c8c162cd9c8417df657cfd6e6,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_29.jpg,400x,OSCC,d5e285df04067987e460ba839e3fed2e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_290.jpg,400x,OSCC,5db8d31ef75a8989f3f91426fa091ffa,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_291.jpg,400x,OSCC,6b24e45302124003489584c6726c396f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_292.jpg,400x,OSCC,435e24be3b0f537c7711796e33c1c51e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_294.jpg,400x,OSCC,30cf14b350ea121cf76e90edb6ee2141,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_295.jpg,400x,OSCC,d0dabc191c7132b31dfb5455ca9ae94d,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_296.jpg,400x,OSCC,5df86feb5941776c4277ee495bab4837,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_297.jpg,400x,OSCC,3ba078a4e4c9a1dfcdfbe965fd419bf8,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_298.jpg,400x,OSCC,9a342d7f24b70596d72ab587550e83f9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_299.jpg,400x,OSCC,88363e0f1d9724a55c94030269bfdad9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_3.jpg,400x,OSCC,b6af08b1ff72628024686a009462da2b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_30.jpg,400x,OSCC,5f0d72c06750c26d91d4383166877d3d,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_300.jpg,400x,OSCC,c22e6e548bd3e5447ab7afb9488fc9a5,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_302.jpg,400x,OSCC,404d030534570ab5587e57bbf6a0b362,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_304.jpg,400x,OSCC,15bc4f773188fd634cf659c60035ed9e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_305.jpg,400x,OSCC,0aa7692295ff4b1469121a4de383c6cf,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_306.jpg,400x,OSCC,c206ac8ee065c2e8271fffa325f041d7,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_310.jpg,400x,OSCC,8a10ff75acfc0fd4c12db2173d1d65a8,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_311.jpg,400x,OSCC,e55f5e36956512b43dd2c11455959438,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_313.jpg,400x,OSCC,54329a76439f386bfc595c175f99a2a0,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_314.jpg,400x,OSCC,4d2b0191d07c480d4d53eeca93f85bdb,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_316.jpg,400x,OSCC,f2414cd0fb170af921c9db0c99f22972,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_317.jpg,400x,OSCC,80c84cccd212213a7b544ba9f9c83831,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_318.jpg,400x,OSCC,729fc473be20e1ce0b2ac52a7a79ff02,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_319.jpg,400x,OSCC,66403e3fce3d5ade297a8eae9df8b5a2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_320.jpg,400x,OSCC,7134b74544425c827429b7512f97e5ac,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_322.jpg,400x,OSCC,af11f8a74759d19540e7595cf935e83a,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_323.jpg,400x,OSCC,8c34b5d16885189a32b3dddb0567b954,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_324.jpg,400x,OSCC,c667d472754ad27c917bc6f4f91f582b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_325.jpg,400x,OSCC,516aa4e70fa35f4ba31b5e4b3f336cf1,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_326.jpg,400x,OSCC,55ea9e50fb88ea5bc36b6a8f65dd0465,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_327.jpg,400x,OSCC,58cbd72705843ca56382b912dd65df7a,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_329.jpg,400x,OSCC,fd0895d25c640d2dc0784c044b319b0c,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_33.jpg,400x,OSCC,b6f51ad654c4611fb7239b0991144982,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_333.jpg,400x,OSCC,75ebca5350930e206cbe4f1d6a970407,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_334.jpg,400x,OSCC,5e127ad37b8ec915340acb63eed2d0d2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_336.jpg,400x,OSCC,c1c7084b0f4e0cba3f4ffb248ada6147,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_339.jpg,400x,OSCC,9974297d6bbf40507b2559ae6608d87d,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_34.jpg,400x,OSCC,efe18dbddb8b3bedd1ac9d62d07a61d2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_340.jpg,400x,OSCC,6f1cc229a4d9060be74e450733248e9d,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_342.jpg,400x,OSCC,2ad399c3e252ef568cb3949a0c8d437c,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_343.jpg,400x,OSCC,527cd1561a93187456d16dd142af74bd,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_344.jpg,400x,OSCC,8dd1455dbcb7d7a0c6a92796147f77dd,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_347.jpg,400x,OSCC,4bfbc8a3e41ad7cbb49340c070c3a2b1,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_348.jpg,400x,OSCC,6463a8ef6e1279c8cde30920e55e73eb,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_350.jpg,400x,OSCC,75a267e333b7f79bd530ef243bc033f9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_351.jpg,400x,OSCC,358183fedb19f2bed9f643a391b59bef,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_352.jpg,400x,OSCC,c4a9bf64f4a1d21fe44cbcd8bdbe523f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_353.jpg,400x,OSCC,8d0ed2aaf42d2791a5fdb800d69ca35f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_354.jpg,400x,OSCC,93c91561bf8803bded8b1e1296b69963,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_355.jpg,400x,OSCC,806a71d25ff0bc0b2e0cabea76add996,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_356.jpg,400x,OSCC,72ad961f9d0a9407267a61d0ddf809ce,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_357.jpg,400x,OSCC,fc11d04779ae2480384b532aefb6fff0,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_359.jpg,400x,OSCC,197f534f5af005d1730252766f5eac9f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_36.jpg,400x,OSCC,8b30336547991a1e2a17e172ae57d906,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_361.jpg,400x,OSCC,654dfea5dc2f306c291f6ddc67c91951,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_362.jpg,400x,OSCC,7d440e311410bd9027cce5b0bb498205,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_365.jpg,400x,OSCC,ac69944f2fc34f3de9b8efa1446487a2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_367.jpg,400x,OSCC,6ba42788dc127911d4655cf4f2056330,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_368.jpg,400x,OSCC,57237f3e40fd4d7036755d44099754a4,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_37.jpg,400x,OSCC,99c97a0bfbbea3585b82f162c5440e34,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_370.jpg,400x,OSCC,df1d1f193f8bf0aa26091df09d92b80b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_371.jpg,400x,OSCC,dd3782d38753da881ff753c8f23d97c3,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_372.jpg,400x,OSCC,4067bd6804d3850ed84749a6c7d0acd1,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_375.jpg,400x,OSCC,8eddf5b910a9d0b796ec09e72fffa14f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_376.jpg,400x,OSCC,c930c2c4c40ef4d2db79aa605c1d9888,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_378.jpg,400x,OSCC,f9ab991770b555618706ca30fef46ea4,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_379.jpg,400x,OSCC,7768d4b3dc0d36dd33992adf4a5829e2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_38.jpg,400x,OSCC,2778b249ed5c56574d08df03691fc49a,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_380.jpg,400x,OSCC,dea76a5316a43954010730deda9c2754,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_381.jpg,400x,OSCC,e617d5cc809fabe5c3c8eb1640bbd84b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_383.jpg,400x,OSCC,cc7e2111dcb4caa8f7a49fd50b46694e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_384.jpg,400x,OSCC,c48fb36a5922758361246929722dc5e2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_385.jpg,400x,OSCC,4c0b2e0f41260723eaaf28ade20871ff,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_387.jpg,400x,OSCC,4ec8893e48500e6b61f5eee63ec33cee,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_389.jpg,400x,OSCC,1891331ac27da75e8d147d7a5d3c7103,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_39.jpg,400x,OSCC,bb9bcdeea1f6be512e948223be6651ae,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_390.jpg,400x,OSCC,9d96f2479f648155caea8e067e070838,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_391.jpg,400x,OSCC,9855104f48919a6cfe8760f9f81ebc1f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_392.jpg,400x,OSCC,1fb0959a015e6fc2e99981d1bdaeb7bc,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_393.jpg,400x,OSCC,8dac634e18db28124ebc1b6d7746ac61,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_395.jpg,400x,OSCC,957a8348db409adfc66c672d40376bd7,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_396.jpg,400x,OSCC,4858eafaee205dcbb8758343d87abb99,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_397.jpg,400x,OSCC,4b8ed8501c0e20397eadb9425f2ce0e0,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_398.jpg,400x,OSCC,1d103e36ec9ce98e6af13a48803b91b8,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_399.jpg,400x,OSCC,21d66be2352b08528589063f77c585f5,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_4.jpg,400x,OSCC,f33f73ad653414aa02bf04092ba534e2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_402.jpg,400x,OSCC,a35e7b4d6d6c5489653115fc1c81957b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_403.jpg,400x,OSCC,f7c2eaafea98a80769342d4468df7685,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_404.jpg,400x,OSCC,e9c0586b06d5aa3ac9953354f844aac0,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_405.jpg,400x,OSCC,11e689456d06db257fc32877d5a5fbea,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_406.jpg,400x,OSCC,a036237ea1390a73a4f5b0282a5eee42,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_407.jpg,400x,OSCC,abdf91e3c1dbe58ff6d5a18eaf7846d9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_408.jpg,400x,OSCC,857e0a14237b569361933a5ee3ab3cb8,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_409.jpg,400x,OSCC,de82f44b395ee03b3b521df45c052173,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_41.jpg,400x,OSCC,d5c545325a19259683186bf156b8c963,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_410.jpg,400x,OSCC,db352c02d5a4d88c6c05211c3631d47b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_411.jpg,400x,OSCC,1fe5f5a860e900a5719349e617c0d955,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_413.jpg,400x,OSCC,e7109dfce943c2fe01cf74e51802462c,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_415.jpg,400x,OSCC,f88e2b2aeae8bd36294df4feae6fee70,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_416.jpg,400x,OSCC,ef2640d57415d7063e2efa96d33e1ac7,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_418.jpg,400x,OSCC,db02dedf2ff2f82e23cb0576dcff1f0c,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_419.jpg,400x,OSCC,14870419234f471a8b46ac14568fa35f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_420.jpg,400x,OSCC,ea8cb0834897e7bc48f84cac818f50bf,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_421.jpg,400x,OSCC,7a44359dbba30d1fcfaa3bc4724eac0b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_423.jpg,400x,OSCC,1b7b4a2e8b917b312ce48ed88141fd3d,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_424.jpg,400x,OSCC,c4378211a310c79c3f5417483de65966,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_426.jpg,400x,OSCC,57536f3013f3f50188a5b33b2d0b0564,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_427.jpg,400x,OSCC,b5199e9683e3f273d2eac872e8d0fee3,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_428.jpg,400x,OSCC,198dcd2069d08783c35694d84b7483b5,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_429.jpg,400x,OSCC,35ee2050b287d88333a629467598850c,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_43.jpg,400x,OSCC,0a372c561698d6fd6af70da4c7432578,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_430.jpg,400x,OSCC,379a1da2844ec912c6dd646f9ea4b13a,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_431.jpg,400x,OSCC,6b6e8b75d7014a057766055f88214afb,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_433.jpg,400x,OSCC,7571200b056723447f5b11c70bcd3a26,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_436.jpg,400x,OSCC,4e85fabb67e20847abd75f3ac6932412,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_437.jpg,400x,OSCC,4c370fb74bcd0bdb63447ae5a23c1d19,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_439.jpg,400x,OSCC,0ca2f0e80d44a739f26d64fcfb7a90e4,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_44.jpg,400x,OSCC,a43b85bd47e10a7ebc864e6320b9ca6e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_441.jpg,400x,OSCC,b8dd08c68025d7d2ff59436fba062f5c,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_442.jpg,400x,OSCC,d2ea88b814067e2f1456f8e28bb6c7be,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_444.jpg,400x,OSCC,422c94a29177151680d65ff69ef67359,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_445.jpg,400x,OSCC,7d4ed395c3ef5ed04fcaf278aa5fcf27,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_446.jpg,400x,OSCC,f08637f5cd6b7e94d5e3d6381094e562,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_447.jpg,400x,OSCC,2eb84d6f4a0bfda8b3f23444592b55c7,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_448.jpg,400x,OSCC,bd1952cbeb30395af31eaf8f714c0065,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_449.jpg,400x,OSCC,405ae9b9c54595428fe6b98e5a5d932b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_45.jpg,400x,OSCC,8650ee27b98a2996bf274a84156fa165,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_450.jpg,400x,OSCC,10dbec2178d676ec6bce95c6d66bef59,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_451.jpg,400x,OSCC,38f763484612f35e4a2e850f45e8f4a1,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_452.jpg,400x,OSCC,2dbc922fef540134bb71660d31208c8d,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_453.jpg,400x,OSCC,4712880229efabf73cefafe92e50da44,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_454.jpg,400x,OSCC,c4c292d04cb1981f1e37fab67f25a94d,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_458.jpg,400x,OSCC,9b122c217cc1dbde0414c728adec1a7c,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_459.jpg,400x,OSCC,58937e9e4a5b790c0ad314528ce5b06e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_463.jpg,400x,OSCC,12746c0848a06d41db9545de6593f805,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_465.jpg,400x,OSCC,df2876f4debd7dce3dc87ee21a240db9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_466.jpg,400x,OSCC,f954edb71d0facbef563adfa2dc74245,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_467.jpg,400x,OSCC,2def04bded2b810e02900425bfc25d0b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_470.jpg,400x,OSCC,4b187c381321d53d8fc43d15ce5d7368,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_473.jpg,400x,OSCC,1f09e060ed42a9d750856ef088fc025b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_475.jpg,400x,OSCC,8baeb64f10c1e7672897644dce503476,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_476.jpg,400x,OSCC,b46214ce87b26bb1f64454a7b82f97f6,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_477.jpg,400x,OSCC,e5f3ffb4d2abe0ce3293e89cbdeddc02,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_478.jpg,400x,OSCC,7412f0077b6f950865539515de68b2ce,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_48.jpg,400x,OSCC,c73551cb8444c67627ffd9e5c878fbbd,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_480.jpg,400x,OSCC,9b1565b3463217a1e27766efe459808d,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_481.jpg,400x,OSCC,3987392ddb27b9c5a17d96ef41d934c5,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_482.jpg,400x,OSCC,1afbcc82dd85f9baf79d43d72ba2ddb0,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_483.jpg,400x,OSCC,4b823d87fd13a328f74d118b1ef55376,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_487.jpg,400x,OSCC,d367a55420f68863b140e940357c29e7,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_489.jpg,400x,OSCC,640306a6c60fcae27ac9f1f8b9bb55b9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_49.jpg,400x,OSCC,036ba8b1c5379a063e43c04ec9abc952,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_490.jpg,400x,OSCC,8dc2802e7340326a6899807aff694d33,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_493.jpg,400x,OSCC,75ee2d61f90cab63fabe1c3cb658c4d7,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_494.jpg,400x,OSCC,3ab114d63714cf0ac82080b3758de4d7,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_50.jpg,400x,OSCC,f2b4c6994c44433f5e4d807fb7beffc4,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_52.jpg,400x,OSCC,081036e7016af19608d3da1b56200b98,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_53.jpg,400x,OSCC,96daf8bd4cc7b838377dbfcec22b7dcd,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_54.jpg,400x,OSCC,11b37658342ed7e46aa6b88a4ef8786e,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_55.jpg,400x,OSCC,28ba7c7f637a6e5580e5535ff8667418,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_58.jpg,400x,OSCC,4e9410ed93b4b6ec70f93691b172b6e2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_60.jpg,400x,OSCC,51c49658081752d6c9be13866d1bc592,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_62.jpg,400x,OSCC,0c709454d21868a718293383e28b4022,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_63.jpg,400x,OSCC,acafa770a00fa9e3bd0e0491ef81f3bc,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_64.jpg,400x,OSCC,b19213a9308fb8e152a5abd8b2587b51,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_65.jpg,400x,OSCC,ca5c42748fdd56cf67d5749e23875a8f,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_67.jpg,400x,OSCC,ccca89774f21eb6f0360700ff3286cef,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_68.jpg,400x,OSCC,2367199dbb5bbb521d968d964ceb3cf1,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_69.jpg,400x,OSCC,52170316aaf20d57dec464136f829045,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_7.jpg,400x,OSCC,964e899cbbca07ad83133c0d518bf954,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_70.jpg,400x,OSCC,0ae31c70bed86c7c3e6b1a5cad094cd0,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_71.jpg,400x,OSCC,c0ce23044ccf433eaf0e2f208ff09a6b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_75.jpg,400x,OSCC,0e185c6d6af5ea127a7c6da75fd4d883,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_76.jpg,400x,OSCC,e39bd6c556b5ce0ac322f7d8adfc71fa,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_77.jpg,400x,OSCC,5b75b2759161d05a886d60562eb531f7,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_78.jpg,400x,OSCC,20c3a37d9dfc2552c7955463c4e72daa,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_79.jpg,400x,OSCC,9be86a42d232860e400c01932d5d7fdd,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_81.jpg,400x,OSCC,be77b04e4c4edf0b8e7f743f8694f73b,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_82.jpg,400x,OSCC,37439722fe37a86254137ee37da7b4d2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_83.jpg,400x,OSCC,359e2a1155eda042b8ca4f1f76325aa2,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_85.jpg,400x,OSCC,0429b83bf92ed0913d4be1f46819f9ac,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_9.jpg,400x,OSCC,dc2d6a03c2dc1799a7c26a69485d5f83,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_90.jpg,400x,OSCC,8480cc0b5b548fadb35e54583546b765,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_92.jpg,400x,OSCC,1afb9bfca710f07689dc6a592308d1c4,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_94.jpg,400x,OSCC,58dc9b6f27bfa8eab0b8cbd61626a217,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_95.jpg,400x,OSCC,ef4b9cf7b39f421ad022484f2bf1ee18,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_96.jpg,400x,OSCC,b4b5d8e6a50951a6ba7778f3c692cae9,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_97.jpg,400x,OSCC,1d8f78738402e6ab82b1d3bb849d1dc0,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_98.jpg,400x,OSCC,8f5c40f9834d445c889807df1d817142,False,keep,train
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_99.jpg,400x,OSCC,e8ba8958184b5e58cf63b3fb415dffdb,False,keep,train
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_10.jpg,400x,Normal,a4deb658eeb6c50a82c92a43f72a06d8,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_106.jpg,400x,Normal,45803d78465dee0f4b1c37f3ccb8a04f,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_111.jpg,400x,Normal,b5d3d1c6d6c3d74d9f2404312003c739,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_114.jpg,400x,Normal,fd4955104ddf489ff506e41283d15441,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_118.jpg,400x,Normal,25e76e207c5a10920713fc6cba05278c,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_13.jpg,400x,Normal,c77d41117df58744f3dc61a0576255b2,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_142.jpg,400x,Normal,62157299586ffd2f12580b9f5f3f0cde,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_148.jpg,400x,Normal,6307e11fbe1289db3e01e5364165627e,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_151.jpg,400x,Normal,91df51e3e36e9a0cfbb9768cbc9d3cc0,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_152.jpg,400x,Normal,549b2c43c6d1137b0a1c27b90d1ead57,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_156.jpg,400x,Normal,78f716386d8cafdd619b2b5d01f8f50f,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_166.jpg,400x,Normal,58ff9306e241eb59608aea30cde82772,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_174.jpg,400x,Normal,76e2d41b339973a542c7649109aa8df3,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_186.jpg,400x,Normal,2a5ed7fa032d1226f128941a427656cc,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_189.jpg,400x,Normal,6cdc8a0453b3cf32529ddda42f00fb39,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_19.jpg,400x,Normal,4202c839f62edcfa6cb1378631cf2607,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_196.jpg,400x,Normal,3bb44647fd92edbb4a9641f564de7017,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_2.jpg,400x,Normal,cc386573e0d64d706eb00f3c979786f8,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_201.jpg,400x,Normal,65b6a1a4392d293811659349ccc9731f,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_21.jpg,400x,Normal,d44af27c5bbd18b3b35920724f6d72f3,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_24.jpg,400x,Normal,3484ae8db416e6b9d5fa73c7b357d706,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_46.jpg,400x,Normal,a05d4f22c5762b6dffacc1ab3870c0d4,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_62.jpg,400x,Normal,d94711fbbc213f5887a6ba806c7ad64b,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_64.jpg,400x,Normal,7c50a1084c69771c688ab74458f66c01,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_70.jpg,400x,Normal,9c3338ea65c525541713406fd8078cf3,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_74.jpg,400x,Normal,afd2d1530d5fc73ec9e22c4c37392e38,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_79.jpg,400x,Normal,8f8194aac94863b16037ce3f43cc0fae,False,keep,val
+data\raw\rahman_v2\Second Set\400x Normal Oral Cavity Histopathological Images\Normal_400x_83.jpg,400x,Normal,f3c01a0c02b3e249eb8b286bbe922cda,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_101.jpg,400x,OSCC,c8b8189b97b00adf537a973bfaeaaccc,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_125.jpg,400x,OSCC,a01fcdab45ae4f26322151f69741fc1d,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_13.jpg,400x,OSCC,3ce81bf65428180de1c8c3211e31ec30,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_135.jpg,400x,OSCC,97888241ba3ed8c41e58ddd2f3750a57,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_14.jpg,400x,OSCC,03e18410070bb14a17addae729c2f280,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_151.jpg,400x,OSCC,9de91628ae4539d796f33409c796de0f,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_153.jpg,400x,OSCC,ab8914256c15a097d650a2ff8d73dd1f,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_154.jpg,400x,OSCC,71af4dbd9f495ea72643c9b568cf8e8c,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_16.jpg,400x,OSCC,f3d27e05496ba0f8969caee844569af0,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_167.jpg,400x,OSCC,0530a4368240d345fd256e01bbeffb93,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_173.jpg,400x,OSCC,5d729e2b624bb7d0eb77203102a83930,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_179.jpg,400x,OSCC,8b5391edd26e9905be8a1c90ec7dc05d,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_193.jpg,400x,OSCC,d24bd20f979b8837c2730e3c7b3f26d7,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_206.jpg,400x,OSCC,9b5c542536676e63130c70c4652729ea,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_207.jpg,400x,OSCC,f87467cb3817d0f3d9ce6e4aac69f837,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_216.jpg,400x,OSCC,33e8dc7ebf2be888a9e501c9a50913d6,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_222.jpg,400x,OSCC,3f0902d3e794e00c2f8739f011b26f4c,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_223.jpg,400x,OSCC,81b50569350e651fcaed270729c3145d,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_227.jpg,400x,OSCC,303d9da04cb7687ae8fb6074fac8e689,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_231.jpg,400x,OSCC,b4219eb1fd5b4c83882f29847d5d8489,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_235.jpg,400x,OSCC,c8d85308fdbcb08a08fadf22bfbfa1d8,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_241.jpg,400x,OSCC,040e07ea344875fd4d5bcf546070fa81,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_280.jpg,400x,OSCC,9f311880167d1d2179313eb5995b5bab,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_281.jpg,400x,OSCC,34931f31a711ec5340cd45f114c7bd82,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_287.jpg,400x,OSCC,2a4193df9b78d0db803805f7e6b58104,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_289.jpg,400x,OSCC,c43d43daf3c582159443e4b48ffc0202,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_293.jpg,400x,OSCC,5156775dc953b966d56951169420640d,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_301.jpg,400x,OSCC,4c8604eb792bc12de40db30b2d3f2947,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_308.jpg,400x,OSCC,c1b9867c68fa855334f1872697f9d69d,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_31.jpg,400x,OSCC,e3d47e8968cb41c50e9819dc89cd5aac,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_315.jpg,400x,OSCC,da7ce8e5dfafc8705142797ada159f68,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_321.jpg,400x,OSCC,1bccc46a55b79af49dd1f6ead251be6c,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_328.jpg,400x,OSCC,7c78bc6495c910f43f1d65d85c751588,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_335.jpg,400x,OSCC,db8aa3eb6ab785dbf7dd6777d3bd1e42,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_337.jpg,400x,OSCC,ca4c09b7ed20366da96c46d9719ab96e,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_341.jpg,400x,OSCC,23240b34a5b31c51850e9a1232bb2227,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_345.jpg,400x,OSCC,054be21230f5d3825f4328074a74c72f,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_35.jpg,400x,OSCC,914ee9daaada0f4c37fd0340475c8200,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_358.jpg,400x,OSCC,763faf40b9edc3222c612526b92712a7,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_364.jpg,400x,OSCC,00f8ab2dac49bf9d66e97d13d5dacc1a,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_369.jpg,400x,OSCC,279a0d58c1d98c222becfc1b493d3e15,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_373.jpg,400x,OSCC,993d42886035c308bd95251a9033d368,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_374.jpg,400x,OSCC,481aeec7cce9365dfdb9e6a9cb4f91f4,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_382.jpg,400x,OSCC,fe8ab8829809cb92816785a352984ee5,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_386.jpg,400x,OSCC,83eaec75c3f2030d2922038050e68c76,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_388.jpg,400x,OSCC,6312e84a41d8946d3902471ccf859e6d,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_394.jpg,400x,OSCC,41bef42f8c4034da211550a6369d3c9f,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_40.jpg,400x,OSCC,1af53c521d90db3c127b92b0ba2e818d,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_412.jpg,400x,OSCC,723591e661ed5ae7d6a440772c7cdb24,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_42.jpg,400x,OSCC,a33300e10c5e80b0581df95d11a32995,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_435.jpg,400x,OSCC,c6685e688940b4263a8010310db23e6f,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_438.jpg,400x,OSCC,072c734cc950757bb7e144d973611574,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_443.jpg,400x,OSCC,6e3053ee5b7230f4411ecdb5c56352e9,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_455.jpg,400x,OSCC,ed74378270af3beb400470aa12480296,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_456.jpg,400x,OSCC,b6a9ca53885823e1126a92ddcb49f492,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_457.jpg,400x,OSCC,c797462bc4cdfdff69afe567cb7d469b,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_46.jpg,400x,OSCC,2c8182a5c23971b2bbd6a1512527bccc,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_460.jpg,400x,OSCC,c89c4116771f3b0b1b79ffb32aea8839,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_464.jpg,400x,OSCC,7f6d85882962dd98970b5dc73b8373f3,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_468.jpg,400x,OSCC,5960bc9479ede22471ae54917ba32c7c,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_469.jpg,400x,OSCC,324249e7564220256b9693c448a14010,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_479.jpg,400x,OSCC,1b668ff314a0a5bf1bca9551ea487d6b,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_484.jpg,400x,OSCC,82bdbde7aa06ea73b155e167e7f991b3,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_6.jpg,400x,OSCC,4445c099d480d9110c599bce8b0a3f5a,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_66.jpg,400x,OSCC,6a680793cd62ae32f17d01f415e442e1,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_72.jpg,400x,OSCC,33d4b156695e04533c5118232cb77f75,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_73.jpg,400x,OSCC,073208888cb5f5cd981165c4d057130b,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_8.jpg,400x,OSCC,800a2ce8b3860702f6516cbfe9c51e5d,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_80.jpg,400x,OSCC,2c1d291c633a5869a3cd1605d3de6549,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_84.jpg,400x,OSCC,8c811a9e17ff66aaad835da5c2324f09,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_86.jpg,400x,OSCC,9be81ef6c60c893e2cca69005c159f10,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_89.jpg,400x,OSCC,74fa3c82a5aaac4d1fcc0fc287f36d03,False,keep,val
+data\raw\rahman_v2\Second Set\400x OSCC Histopathological Images\OSCC_400x_93.jpg,400x,OSCC,66dbbc939b1552773bede27ca41d3782,False,keep,val
