@@ -215,16 +215,39 @@ def apply_audit_decisions(project_dir: Path) -> pd.DataFrame:
     return dataframe
 
 
-def create_stratified_splits(project_dir: Path) -> None:
+def create_stratified_splits(
+    project_dir: Path,
+    overwrite: bool = False,
+) -> Dict[str, pd.DataFrame]:
     """Create and summarize fixed stratified train, validation, and test splits.
 
     Args:
         project_dir: Project directory containing the audit CSV.
+        overwrite: Whether to regenerate existing split CSV files.
 
     Returns:
-        None.
+        Split DataFrames keyed by magnification.
     """
     audit_dir = project_dir / "outputs" / "dataset_audit"
+    split_paths = {
+        magnification: audit_dir / f"splits_{magnification}.csv"
+        for magnification in ["100x", "400x"]
+    }
+    existing_split_paths = {
+        magnification: path
+        for magnification, path in split_paths.items()
+        if path.exists()
+    }
+    if existing_split_paths and not overwrite:
+        print(
+            "⚠️ Existing split CSVs found. Loading saved splits without "
+            "modification (pass overwrite=True to force regeneration)."
+        )
+        return {
+            magnification: pd.read_csv(path, encoding="utf-8")
+            for magnification, path in existing_split_paths.items()
+        }
+
     audit_dataframe = pd.read_csv(
         audit_dir / "dataset_audit.csv",
         encoding="utf-8",
@@ -238,6 +261,7 @@ def create_stratified_splits(project_dir: Path) -> None:
     clean_dataframe = audit_dataframe[
         (audit_dataframe["audit_decision"] == "keep") & raw_image_mask
     ].copy()
+    split_dataframes: Dict[str, pd.DataFrame] = {}
 
     for magnification in ["100x", "400x"]:
         subset = clean_dataframe[
@@ -263,10 +287,11 @@ def create_stratified_splits(project_dir: Path) -> None:
             [train_dataframe, validation_dataframe, test_dataframe]
         ).sort_values(["split", "rel_path"])
         split_dataframe.to_csv(
-            audit_dir / f"splits_{magnification}.csv",
+            split_paths[magnification],
             index=False,
             encoding="utf-8",
         )
+        split_dataframes[magnification] = split_dataframe
         print(f"=== {magnification} Split Summary ===")
         print(
             pd.crosstab(
@@ -276,3 +301,4 @@ def create_stratified_splits(project_dir: Path) -> None:
             ),
             "\n",
         )
+    return split_dataframes

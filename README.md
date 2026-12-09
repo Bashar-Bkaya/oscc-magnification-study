@@ -34,8 +34,9 @@ Dataset source:
 https://data.mendeley.com/datasets/ftmp4cvtmb/2
 
 The distribution above describes the published raw dataset. Excluded copies
-are stored separately in `data/quarantine_duplicates` and are not part of the
-raw image inventory or train/validation/test splits.
+are stored separately in `data/quarantine_duplicates` and must not be included
+in train/validation/test splits. Check saved split paths before training to
+ensure they refer only to `data/raw`.
 
 ## Methodology
 
@@ -48,6 +49,13 @@ The implemented workflow is organized into three notebooks:
 Splits use a 70/15/15 ratio with random seed 42. Training defaults are 30
 epochs, batch size 16, AdamW learning rate `1e-4`, weight decay `1e-4`, and
 early-stopping patience 7 based on validation macro F1.
+
+The intended clean split totals are 520 images for 100x and 673 for 400x.
+Confirm every saved row refers to `data/raw` before treating the CSVs as clean.
+Once training has started, do not rerun split generation:
+`create_stratified_splits` loads existing split files by default. Pass
+`overwrite=True` only when intentionally regenerating splits for a new
+experiment.
 
 ## Models
 
@@ -71,6 +79,8 @@ The planned test-set metrics are:
 - ROC-AUC
 
 Confusion matrices and ROC curves will also be used for analysis.
+Report the full-fine-tuning results across seeds 42, 123, and 456 as mean ±
+standard deviation, with OSCC as the positive class.
 
 ## Runtime
 
@@ -111,7 +121,8 @@ OSCC-Magnification-Study/
 ```
 
 Run the notebooks in numerical order in Google Colab. Notebook 01 writes the
-audit and split CSVs; rerun it when those artifacts should be regenerated.
+audit CSV and, when split CSVs are absent, creates the fixed splits. Do not
+rerun split generation after training starts.
 Reusable data and training logic is maintained in `src/oscc_study/`.
 
 ## Project Status
