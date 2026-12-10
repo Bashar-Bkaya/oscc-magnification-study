@@ -33,6 +33,23 @@ The study uses the following public dataset:
 Dataset source:
 https://data.mendeley.com/datasets/ftmp4cvtmb/2
 
+## Dataset Hygiene & Split Summary
+
+Exact MD5 auditing removes all 28 images belonging to 14 cross-class label
+conflicts and the two extra same-class duplicate copies. This leaves 1,194
+clean images. Excluded copies are placed under `data/quarantine_duplicates/`;
+the original files under `data/raw/` are not modified.
+
+| Magnification | Normal | OSCC | Total | Train | Val | Test |
+|---|---:|---:|---:|---:|---:|---:|
+| 100x | 85 | 436 | 521 | 364 | 78 | 79 |
+| 400x | 190 | 483 | 673 | 471 | 101 | 101 |
+
+Splits are generated separately by magnification using stratified 70/15/15
+splits with `random_state=42`. Class weights are computed from training data
+only. Random flips and rotations are applied only to training images;
+validation and test use deterministic resize and ImageNet normalization.
+
 The distribution above describes the published raw dataset. Excluded copies
 are stored separately in `data/quarantine_duplicates` and must not be included
 in train/validation/test splits. Check saved split paths before training to
@@ -40,18 +57,17 @@ ensure they refer only to `data/raw`.
 
 ## Methodology
 
-The implemented workflow is organized into three notebooks:
+The implemented workflow is organized into four notebooks:
 
 1. Audit raw images and identify exact duplicates or label conflicts
 2. Create fixed stratified train/validation/test splits and prepare local copies
 3. Train the selected models and save checkpoints and training histories
+4. Evaluate held-out test performance and generate summary figures
 
-Splits use a 70/15/15 ratio with random seed 42. Training defaults are 30
+Training defaults are 30
 epochs, batch size 16, AdamW learning rate `1e-4`, weight decay `1e-4`, and
 early-stopping patience 7 based on validation macro F1.
 
-The intended clean split totals are 520 images for 100x and 673 for 400x.
-Confirm every saved row refers to `data/raw` before treating the CSVs as clean.
 Once training has started, do not rerun split generation:
 `create_stratified_splits` loads existing split files by default. Pass
 `overwrite=True` only when intentionally regenerating splits for a new
@@ -66,10 +82,12 @@ Implemented architectures:
 
 ## Evaluation Metrics
 
-Training histories currently record loss, accuracy, and macro F1 for the
-training and validation sets. Final held-out test evaluation is still pending.
+Training histories record loss, accuracy, and macro F1 for the training and
+validation sets. The evaluation pipeline reports held-out test metrics across
+the three full-fine-tuning seeds (42, 123, and 456); two seed-42
+frozen-backbone runs are reported separately.
 
-The planned test-set metrics are:
+The test-set metrics are:
 
 - Accuracy
 - Precision
@@ -80,7 +98,8 @@ The planned test-set metrics are:
 
 Confusion matrices and ROC curves will also be used for analysis.
 Report the full-fine-tuning results across seeds 42, 123, and 456 as mean ±
-standard deviation, with OSCC as the positive class.
+standard deviation, with OSCC as the positive class. Test data is not used for
+checkpoint selection or early stopping; validation macro F1 is used for both.
 
 ## Runtime
 
@@ -101,13 +120,15 @@ OSCC-Magnification-Study/
 ├── notebooks/
 │   ├── 01_Dataset_Audit.ipynb
 │   ├── 02_Data_Preparation.ipynb
-│   └── 03_Model_Training.ipynb
+│   ├── 03_Model_Training.ipynb
+│   └── 04_Evaluation.ipynb
 ├── src/
 │   └── oscc_study/
 │       ├── __init__.py
 │       ├── dataset_audit.py
 │       ├── data_pipeline.py
 │       ├── paths.py
+│       ├── evaluation.py
 │       └── training.py
 ├── outputs/
 │   ├── dataset_audit/
@@ -121,15 +142,15 @@ OSCC-Magnification-Study/
 ```
 
 Run the notebooks in numerical order in Google Colab. Notebook 01 writes the
-audit CSV and, when split CSVs are absent, creates the fixed splits. Do not
-rerun split generation after training starts.
+audit CSV and creates splits only when they are absent. Do not rerun split
+generation after training starts.
 Reusable data and training logic is maintained in `src/oscc_study/`.
 
 ## Project Status
 
-Dataset auditing, split generation, data loading, and model training are
-implemented. Held-out test evaluation, comparison figures, and the final
-research write-up remain in progress.
+Dataset auditing, split generation, data loading, training, and held-out
+evaluation are implemented. Re-run the pipeline to recreate fresh outputs
+before reporting final results; the research write-up remains in progress.
 
 ## Dataset Citation
 
