@@ -29,8 +29,6 @@ Thumbs.db
 desktop.ini
 .vscode/
 
-# Archived local outputs & temporary notes
-/outputs_old/
-son_command.md
+# Temporary planning artifacts
 implementation_plan.md
 walkthrough.md
