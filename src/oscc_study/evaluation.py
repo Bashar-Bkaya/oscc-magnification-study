@@ -399,3 +399,177 @@ def plot_training_curves(seed: int = 42, show: bool = True) -> Path:
         plt.show()
     plt.close(fig)
     return out_path
+
+
+# Plot grouped Mean ± SD bars for magnification comparison and frozen ablation.
+def plot_performance_comparison(show: bool = True) -> Path:
+    """Render and export a 2-panel 300-DPI Mean ± SD comparison figure."""
+    FIGURES_DIR.mkdir(parents=True, exist_ok=True)
+    df_runs = pd.read_csv(METRICS_DIR / "test_results_all_runs.csv")
+    ft_runs = df_runs[df_runs["Mode"] == "finetune"]
+    fr_runs = df_runs[df_runs["Mode"] == "frozen"]
+
+    fig, (ax_mag, ax_abl) = plt.subplots(
+        1,
+        2,
+        figsize=(14.5, 6.0),
+        dpi=300,
+        gridspec_kw={"width_ratios": [1.65, 1.0]},
+    )
+
+    # Panel (a): 3-seed Mean ± SD comparison across 100x vs. 400x fine-tuned runs.
+    panel_a_metrics = ["Accuracy", "Specificity", "Macro_F1", "ROC_AUC"]
+    panel_a_labels = ["Accuracy", "Specificity", "Macro-F1", "ROC-AUC"]
+    series_spec = [
+        ("ResNet50", "100x", "ResNet50 (100\u00d7)", "#1F5A96"),
+        ("ResNet50", "400x", "ResNet50 (400\u00d7)", "#8EB8DC"),
+        ("EfficientNetB0", "100x", "EfficientNetB0 (100\u00d7)", "#0F7B6C"),
+        ("EfficientNetB0", "400x", "EfficientNetB0 (400\u00d7)", "#7ECBA9"),
+    ]
+    x_pos = np.arange(len(panel_a_metrics))
+    bar_w = 0.19
+
+    for idx, (model_name, mag, label, color) in enumerate(series_spec):
+        subset = ft_runs[
+            (ft_runs["Model"] == model_name) & (ft_runs["Magnification"] == mag)
+        ]
+        means = [float(subset[m].mean()) for m in panel_a_metrics]
+        sds = [float(subset[m].std(ddof=1)) for m in panel_a_metrics]
+        # Clamp upper error bars at 1.0 so bounded metrics never visually exceed 1.0.
+        upper_errs = [min(sd, max(0.0, 1.0 - m)) for m, sd in zip(means, sds)]
+        offsets = x_pos + (idx - 1.5) * bar_w
+        bars = ax_mag.bar(
+            offsets,
+            means,
+            width=bar_w,
+            yerr=[sds, upper_errs],
+            capsize=3,
+            color=color,
+            edgecolor="#222222",
+            linewidth=0.6,
+            error_kw={"elinewidth": 1.0, "ecolor": "#222222"},
+            label=label,
+            zorder=3,
+        )
+        for bar, mean_val, up_err in zip(bars, means, upper_errs):
+            ax_mag.text(
+                bar.get_x() + bar.get_width() / 2.0,
+                mean_val + up_err + 0.008,
+                f"{mean_val:.3f}",
+                ha="center",
+                va="bottom",
+                fontsize=7.6,
+                fontweight="bold",
+                color="#222222",
+            )
+
+    ax_mag.set_xticks(x_pos)
+    ax_mag.set_xticklabels(panel_a_labels, fontsize=10, fontweight="bold")
+    ax_mag.set_ylim(0.70, 1.055)
+    ax_mag.set_yticks([0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 1.00])
+    ax_mag.set_ylabel("Held-Out Test Score", fontsize=10, fontweight="bold")
+    ax_mag.set_title(
+        "(a) Magnification & Architecture Effect (Full Fine-Tuning, 3-Seed Mean \u00b1 SD)",
+        fontsize=10.5,
+        fontweight="bold",
+        pad=10,
+    )
+    ax_mag.grid(axis="y", linestyle="--", alpha=0.35, zorder=0)
+    ax_mag.spines["top"].set_visible(False)
+    ax_mag.spines["right"].set_visible(False)
+    ax_mag.legend(
+        loc="upper center",
+        bbox_to_anchor=(0.5, -0.11),
+        ncol=4,
+        frameon=False,
+        fontsize=8.6,
+    )
+
+    # Panel (b): Full fine-tuning vs. frozen-backbone ablation at 100x.
+    abl_groups = ["ResNet50 (100\u00d7)", "EfficientNetB0 (100\u00d7)"]
+    x_abl = np.arange(len(abl_groups))
+    w_abl = 0.19
+
+    ft_f1_means, ft_f1_sds, fr_f1_vals = [], [], []
+    ft_auc_means, ft_auc_sds, fr_auc_vals = [], [], []
+    for model_name in MODELS:
+        s_ft = ft_runs[
+            (ft_runs["Model"] == model_name) & (ft_runs["Magnification"] == "100x")
+        ]
+        s_fr = fr_runs[
+            (fr_runs["Model"] == model_name) & (fr_runs["Magnification"] == "100x")
+        ]
+        ft_f1_means.append(float(s_ft["Macro_F1"].mean()))
+        ft_f1_sds.append(float(s_ft["Macro_F1"].std(ddof=1)))
+        fr_f1_vals.append(float(s_fr["Macro_F1"].iloc[0]))
+        ft_auc_means.append(float(s_ft["ROC_AUC"].mean()))
+        ft_auc_sds.append(float(s_ft["ROC_AUC"].std(ddof=1)))
+        fr_auc_vals.append(float(s_fr["ROC_AUC"].iloc[0]))
+
+    abl_bars = [
+        (x_abl - 1.5 * w_abl, ft_f1_means, ft_f1_sds, "#0F7B6C", "Fine-Tuned Macro-F1"),
+        (x_abl - 0.5 * w_abl, fr_f1_vals, None, "#D97757", "Frozen Macro-F1"),
+        (x_abl + 0.5 * w_abl, ft_auc_means, ft_auc_sds, "#1F5A96", "Fine-Tuned ROC-AUC"),
+        (x_abl + 1.5 * w_abl, fr_auc_vals, None, "#A8BDD4", "Frozen ROC-AUC"),
+    ]
+    for positions, vals, errs, color, label in abl_bars:
+        if errs is not None:
+            up_errs = [min(sd, max(0.0, 1.0 - m)) for m, sd in zip(vals, errs)]
+            yerr_arg = [errs, up_errs]
+        else:
+            up_errs = [0.0] * len(vals)
+            yerr_arg = None
+        bars = ax_abl.bar(
+            positions,
+            vals,
+            width=w_abl,
+            yerr=yerr_arg,
+            capsize=3 if errs is not None else 0,
+            color=color,
+            edgecolor="#222222",
+            linewidth=0.6,
+            error_kw={"elinewidth": 1.0, "ecolor": "#222222"},
+            label=label,
+            zorder=3,
+        )
+        for bar, val, up_pad in zip(bars, vals, up_errs):
+            ax_abl.text(
+                bar.get_x() + bar.get_width() / 2.0,
+                val + up_pad + 0.008,
+                f"{val:.3f}",
+                ha="center",
+                va="bottom",
+                fontsize=7.6,
+                fontweight="bold",
+                color="#222222",
+            )
+
+    ax_abl.set_xticks(x_abl)
+    ax_abl.set_xticklabels(abl_groups, fontsize=10, fontweight="bold")
+    ax_abl.set_ylim(0.55, 1.055)
+    ax_abl.set_yticks([0.60, 0.70, 0.80, 0.90, 1.00])
+    ax_abl.set_ylabel("Held-Out Test Score", fontsize=10, fontweight="bold")
+    ax_abl.set_title(
+        "(b) Full Fine-Tuning vs. Frozen Backbone (100\u00d7)",
+        fontsize=10.5,
+        fontweight="bold",
+        pad=10,
+    )
+    ax_abl.grid(axis="y", linestyle="--", alpha=0.35, zorder=0)
+    ax_abl.spines["top"].set_visible(False)
+    ax_abl.spines["right"].set_visible(False)
+    ax_abl.legend(
+        loc="upper center",
+        bbox_to_anchor=(0.5, -0.11),
+        ncol=2,
+        frameon=False,
+        fontsize=8.6,
+    )
+
+    fig.tight_layout()
+    out_path = FIGURES_DIR / "performance_comparison_test.png"
+    fig.savefig(out_path, dpi=300, bbox_inches="tight")
+    if show:
+        plt.show()
+    plt.close(fig)
+    return out_path

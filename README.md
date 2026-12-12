@@ -1,10 +1,15 @@
 # OSCC Histopathological Image Classification: Magnification Study
 
+[![Status](https://img.shields.io/badge/Status-Completed-2ea44f?style=flat-square)](outputs/README.md)
+[![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-ee4c2c?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Dataset](https://img.shields.io/badge/Dataset-Mendeley%20Data%20v2-1f5a96?style=flat-square)](https://doi.org/10.17632/ftmp4cvtmb.2)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0f7b6c?style=flat-square)](LICENSE)
+
 ## Project Overview
 
 This project investigates the effect of microscopic magnification levels (100× and 400×) on deep learning performance in classifying Oral Squamous Cell Carcinoma (OSCC) and normal oral tissue using histopathological images.
 
-The study focuses on comparing model performance across different magnification levels and evaluating the influence of image resolution and tissue detail on classification results.
+The study compares transfer-learning performance across magnifications and CNN architectures under strict duplicate auditing, zero-leakage stratified splitting, and multi-seed held-out evaluation.
 
 ## Research Questions
 
@@ -59,6 +64,31 @@ Held-out test set performance across all conditions (**Mean ± SD** for 3-seed f
 | ResNet50 | 100× | frozen | 1 | 0.7595 | 0.9434 | 0.7576 | 0.7692 | 0.8403 | 0.5128 | 0.6766 | 0.8706 |
 | EfficientNetB0 | 100× | frozen | 1 | 0.8354 | 0.9206 | 0.8788 | 0.6154 | 0.8992 | 0.5517 | 0.7255 | 0.9044 |
 
+### Visual Results Summary
+
+![Held-Out Test Performance Comparison: Magnification Effect & Frozen-Backbone Ablation](outputs/figures/performance_comparison_test.png)
+*Figure 1: Held-out test performance across magnifications and architectures (3-seed Mean ± SD, upper error bars bounded at 1.0) and full fine-tuning vs. frozen-backbone ablation at 100×.*
+
+<table>
+  <tr>
+    <td width="54%" align="center">
+      <img src="outputs/figures/confusion_matrices_test.png" alt="Held-Out Test Confusion Matrices (seed=42)" />
+      <br /><sub><em>Figure 2: Held-out test confusion matrices across primary conditions (seed=42).</em></sub>
+    </td>
+    <td width="46%" align="center">
+      <img src="outputs/figures/roc_curves_test.png" alt="Held-Out Test ROC Curves (seed=42)" />
+      <br /><sub><em>Figure 3: Combined held-out test ROC curves (seed=42).</em></sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>View Dual-Axis Training &amp; Validation Learning Curves (seed=42)</strong></summary>
+  <br />
+  <img src="outputs/figures/training_curves_seed42.png" alt="Dual-Axis Training and Validation Curves (seed=42)" />
+  <br /><sub><em>Figure 4: Training/validation cross-entropy loss (left axis) and macro-F1 (right axis) across epochs until early stopping (patience=7).</em></sub>
+</details>
+
 ## Concise Answers to Research Questions (RQ1–RQ3)
 
 - **RQ1 — Magnification Effect (100× vs. 400×):** Lower magnification (**100×**) substantially outperforms **400×** across every metric for both fine-tuned architectures. Moving from 100× to 400× decreases Accuracy (`0.9662 → 0.9076` for ResNet50; `0.9747 → 0.9142` for EfficientNetB0), Macro-F1 (`0.9407 → 0.8877`; `0.9566 → 0.8930`), ROC-AUC (`0.9926 → 0.9644`; `0.9984 → 0.9729`), and especially Specificity (`0.9487 → 0.8391`; `1.0000 → 0.8161`). Broader tissue-level architectural context at 100× provides stronger Normal vs. OSCC discrimination than narrower high-magnification fields at 400×.
@@ -66,6 +96,15 @@ Held-out test set performance across all conditions (**Mean ± SD** for 3-seed f
 - **RQ3 — Best Balanced Configuration:** **Full fine-tuned EfficientNetB0 at 100×** delivers the highest and most balanced performance across all three seeds, achieving Accuracy `0.9747 ± 0.0000`, Precision `1.0000 ± 0.0000`, Recall (Sensitivity) `0.9697 ± 0.0000`, Specificity `1.0000 ± 0.0000`, Macro-F1 `0.9566 ± 0.0000`, and ROC-AUC `0.9984 ± 0.0018` (`TN=13`, `FP=0`, `FN=2`, `TP=64` in every seed). Full fine-tuning is critical: freezing the pretrained backbone at 100× reduces Macro-F1 by `0.2311` for EfficientNetB0 (`0.9566 → 0.7255`) and `0.2641` for ResNet50 (`0.9407 → 0.6766`).
 
 ## Methodology
+
+```mermaid
+flowchart LR
+    A["Raw Dataset (1,224 images)"] --> B["MD5 Audit & Quarantine (-30)"]
+    B --> C["Clean Dataset (1,194 images)"]
+    C --> D["Stratified 70/15/15 Splits (100x & 400x)"]
+    D --> E["14 Training Runs (ResNet50 & EfficientNetB0)"]
+    E --> F["Held-Out Test Evaluation & 300-DPI Figures"]
+```
 
 The implemented workflow is organized into four notebooks executed in numerical order on Google Colab:
 
@@ -109,6 +148,7 @@ OSCC-Magnification-Study/
 │       ├── evaluation.py
 │       ├── paths.py
 │       └── training.py
+├── LICENSE
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -125,4 +165,4 @@ https://doi.org/10.17632/ftmp4cvtmb.2
 
 ## License
 
-The license for the source code and the terms of use for the dataset will be specified separately.
+The source code in this repository is licensed under the [MIT License](LICENSE). The histopathological image dataset is governed separately by its original terms of use on [Mendeley Data](https://doi.org/10.17632/ftmp4cvtmb.2).
