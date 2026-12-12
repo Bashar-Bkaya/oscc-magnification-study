@@ -49,11 +49,8 @@ Splits are generated separately by magnification using stratified 70/15/15
 splits with `random_state=42`. Class weights are computed from training data
 only. Random flips and rotations are applied only to training images;
 validation and test use deterministic resize and ImageNet normalization.
-
-The distribution above describes the published raw dataset. Excluded copies
-are stored separately in `data/quarantine_duplicates` and must not be included
-in train/validation/test splits. Check saved split paths before training to
-ensure they refer only to `data/raw`.
+All split rows are validated to reference strictly `data/raw/` with zero
+MD5 or path overlap across splits or magnifications.
 
 ## Methodology
 
@@ -83,7 +80,9 @@ Implemented architectures:
 ## Evaluation Metrics
 
 Training histories record loss, accuracy, and macro F1 for the training and
-validation sets. The evaluation pipeline reports held-out test metrics across
+validation sets, while `outputs/metrics/training_metadata.json` records
+per-run hyperparameters, split checksums, class weights, and runtime versions.
+The evaluation pipeline reports held-out test metrics across
 the three full-fine-tuning seeds (42, 123, and 456); two seed-42
 frozen-backbone runs are reported separately.
 
@@ -103,10 +102,11 @@ checkpoint selection or early stopping; validation macro F1 is used for both.
 
 ## Runtime
 
-The notebooks target Google Colab and require Google Drive mounting. Use the
-Colab-provided PyTorch and Torchvision builds so the runtime can select
-compatible CPU or GPU packages; these platform-specific packages are not
-pinned in `requirements.txt`.
+The notebooks are configured for Google Colab (GPU + Google Drive mounting) as
+the primary training runtime and also auto-resolve local Windows/VS Code paths
+for offline auditing, code checks, and testing. Use the Colab-provided PyTorch
+and Torchvision builds (or install platform-specific builds locally); these
+hardware-dependent packages are intentionally omitted from `requirements.txt`.
 
 ## Repository Structure
 

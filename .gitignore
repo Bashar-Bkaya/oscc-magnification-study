@@ -7,6 +7,7 @@ data/quarantine_duplicates/
 *.png
 *.tif
 *.tiff
+!outputs/figures/*.png
 
 # Trained Model Weights
 outputs/models/
@@ -25,8 +26,11 @@ __pycache__/
 # OS & IDE files
 .DS_Store
 Thumbs.db
+desktop.ini
 .vscode/
 
-
+# Archived local outputs & temporary notes
 /outputs_old/
 son_command.md
+implementation_plan.md
+walkthrough.md
