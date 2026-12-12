@@ -1,0 +1,618 @@
+{
+  "EfficientNetB0_100x_finetune_seed123": {
+    "dataset": {
+      "class_weights": [
+        3.084746,
+        0.596721
+      ],
+      "n_test_held_out": 79,
+      "n_train": 364,
+      "n_val": 78,
+      "split_file": "outputs/dataset_audit/splits_100x.csv",
+      "split_file_md5": "df98b1b11ec1d3890c1238b42e107b44"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T13:10:19.374408+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "EfficientNetB0_100x_finetune_seed123",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "100x",
+    "mode": "finetune",
+    "model_name": "EfficientNetB0",
+    "results": {
+      "best_epoch": 11,
+      "best_val_macro_f1": 0.977606,
+      "early_stopped": true,
+      "stopped_epoch": 18,
+      "train_time_sec": 559.68
+    },
+    "seed": 123
+  },
+  "EfficientNetB0_100x_finetune_seed42": {
+    "dataset": {
+      "class_weights": [
+        3.084746,
+        0.596721
+      ],
+      "n_test_held_out": 79,
+      "n_train": 364,
+      "n_val": 78,
+      "split_file": "outputs/dataset_audit/splits_100x.csv",
+      "split_file_md5": "df98b1b11ec1d3890c1238b42e107b44"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T11:52:42.244447+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "EfficientNetB0_100x_finetune_seed42",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "100x",
+    "mode": "finetune",
+    "model_name": "EfficientNetB0",
+    "results": {
+      "best_epoch": 8,
+      "best_val_macro_f1": 0.956473,
+      "early_stopped": true,
+      "stopped_epoch": 15,
+      "train_time_sec": 476.17
+    },
+    "seed": 42
+  },
+  "EfficientNetB0_100x_finetune_seed456": {
+    "dataset": {
+      "class_weights": [
+        3.084746,
+        0.596721
+      ],
+      "n_test_held_out": 79,
+      "n_train": 364,
+      "n_val": 78,
+      "split_file": "outputs/dataset_audit/splits_100x.csv",
+      "split_file_md5": "df98b1b11ec1d3890c1238b42e107b44"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T13:22:17.255187+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "EfficientNetB0_100x_finetune_seed456",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "100x",
+    "mode": "finetune",
+    "model_name": "EfficientNetB0",
+    "results": {
+      "best_epoch": 16,
+      "best_val_macro_f1": 1.0,
+      "early_stopped": true,
+      "stopped_epoch": 23,
+      "train_time_sec": 715.54
+    },
+    "seed": 456
+  },
+  "EfficientNetB0_100x_frozen_seed42": {
+    "dataset": {
+      "class_weights": [
+        3.084746,
+        0.596721
+      ],
+      "n_test_held_out": 79,
+      "n_train": 364,
+      "n_val": 78,
+      "split_file": "outputs/dataset_audit/splits_100x.csv",
+      "split_file_md5": "df98b1b11ec1d3890c1238b42e107b44"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T12:25:45.944417+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "EfficientNetB0_100x_frozen_seed42",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "100x",
+    "mode": "frozen",
+    "model_name": "EfficientNetB0",
+    "results": {
+      "best_epoch": 8,
+      "best_val_macro_f1": 0.815385,
+      "early_stopped": true,
+      "stopped_epoch": 15,
+      "train_time_sec": 462.25
+    },
+    "seed": 42
+  },
+  "EfficientNetB0_400x_finetune_seed123": {
+    "dataset": {
+      "class_weights": [
+        1.770677,
+        0.696746
+      ],
+      "n_test_held_out": 101,
+      "n_train": 471,
+      "n_val": 101,
+      "split_file": "outputs/dataset_audit/splits_400x.csv",
+      "split_file_md5": "28e112ff69c61ac6e506c840321ae720"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T13:34:49.542921+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "EfficientNetB0_400x_finetune_seed123",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "400x",
+    "mode": "finetune",
+    "model_name": "EfficientNetB0",
+    "results": {
+      "best_epoch": 12,
+      "best_val_macro_f1": 0.937539,
+      "early_stopped": true,
+      "stopped_epoch": 19,
+      "train_time_sec": 749.66
+    },
+    "seed": 123
+  },
+  "EfficientNetB0_400x_finetune_seed42": {
+    "dataset": {
+      "class_weights": [
+        1.770677,
+        0.696746
+      ],
+      "n_test_held_out": 101,
+      "n_train": 471,
+      "n_val": 101,
+      "split_file": "outputs/dataset_audit/splits_400x.csv",
+      "split_file_md5": "28e112ff69c61ac6e506c840321ae720"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T12:06:02.635600+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "EfficientNetB0_400x_finetune_seed42",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "400x",
+    "mode": "finetune",
+    "model_name": "EfficientNetB0",
+    "results": {
+      "best_epoch": 13,
+      "best_val_macro_f1": 0.903257,
+      "early_stopped": true,
+      "stopped_epoch": 20,
+      "train_time_sec": 797.71
+    },
+    "seed": 42
+  },
+  "EfficientNetB0_400x_finetune_seed456": {
+    "dataset": {
+      "class_weights": [
+        1.770677,
+        0.696746
+      ],
+      "n_test_held_out": 101,
+      "n_train": 471,
+      "n_val": 101,
+      "split_file": "outputs/dataset_audit/splits_400x.csv",
+      "split_file_md5": "28e112ff69c61ac6e506c840321ae720"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T13:46:49.936761+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "EfficientNetB0_400x_finetune_seed456",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "400x",
+    "mode": "finetune",
+    "model_name": "EfficientNetB0",
+    "results": {
+      "best_epoch": 11,
+      "best_val_macro_f1": 0.925881,
+      "early_stopped": true,
+      "stopped_epoch": 18,
+      "train_time_sec": 717.74
+    },
+    "seed": 456
+  },
+  "ResNet50_100x_finetune_seed123": {
+    "dataset": {
+      "class_weights": [
+        3.084746,
+        0.596721
+      ],
+      "n_test_held_out": 79,
+      "n_train": 364,
+      "n_val": 78,
+      "split_file": "outputs/dataset_audit/splits_100x.csv",
+      "split_file_md5": "df98b1b11ec1d3890c1238b42e107b44"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T12:32:05.961337+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "ResNet50_100x_finetune_seed123",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "100x",
+    "mode": "finetune",
+    "model_name": "ResNet50",
+    "results": {
+      "best_epoch": 5,
+      "best_val_macro_f1": 0.936465,
+      "early_stopped": true,
+      "stopped_epoch": 12,
+      "train_time_sec": 377.46
+    },
+    "seed": 123
+  },
+  "ResNet50_100x_finetune_seed42": {
+    "dataset": {
+      "class_weights": [
+        3.084746,
+        0.596721
+      ],
+      "n_test_held_out": 79,
+      "n_train": 364,
+      "n_val": 78,
+      "split_file": "outputs/dataset_audit/splits_100x.csv",
+      "split_file_md5": "df98b1b11ec1d3890c1238b42e107b44"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T11:32:29.106831+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "ResNet50_100x_finetune_seed42",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "100x",
+    "mode": "finetune",
+    "model_name": "ResNet50",
+    "results": {
+      "best_epoch": 14,
+      "best_val_macro_f1": 0.977606,
+      "early_stopped": true,
+      "stopped_epoch": 21,
+      "train_time_sec": 686.23
+    },
+    "seed": 42
+  },
+  "ResNet50_100x_finetune_seed456": {
+    "dataset": {
+      "class_weights": [
+        3.084746,
+        0.596721
+      ],
+      "n_test_held_out": 79,
+      "n_train": 364,
+      "n_val": 78,
+      "split_file": "outputs/dataset_audit/splits_100x.csv",
+      "split_file_md5": "df98b1b11ec1d3890c1238b42e107b44"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T12:40:37.475629+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "ResNet50_100x_finetune_seed456",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "100x",
+    "mode": "finetune",
+    "model_name": "ResNet50",
+    "results": {
+      "best_epoch": 9,
+      "best_val_macro_f1": 0.977606,
+      "early_stopped": true,
+      "stopped_epoch": 16,
+      "train_time_sec": 508.8
+    },
+    "seed": 456
+  },
+  "ResNet50_100x_frozen_seed42": {
+    "dataset": {
+      "class_weights": [
+        3.084746,
+        0.596721
+      ],
+      "n_test_held_out": 79,
+      "n_train": 364,
+      "n_val": 78,
+      "split_file": "outputs/dataset_audit/splits_100x.csv",
+      "split_file_md5": "df98b1b11ec1d3890c1238b42e107b44"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T12:18:01.452302+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "ResNet50_100x_frozen_seed42",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "100x",
+    "mode": "frozen",
+    "model_name": "ResNet50",
+    "results": {
+      "best_epoch": 16,
+      "best_val_macro_f1": 0.778581,
+      "early_stopped": true,
+      "stopped_epoch": 23,
+      "train_time_sec": 716.14
+    },
+    "seed": 42
+  },
+  "ResNet50_400x_finetune_seed123": {
+    "dataset": {
+      "class_weights": [
+        1.770677,
+        0.696746
+      ],
+      "n_test_held_out": 101,
+      "n_train": 471,
+      "n_val": 101,
+      "split_file": "outputs/dataset_audit/splits_400x.csv",
+      "split_file_md5": "28e112ff69c61ac6e506c840321ae720"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T12:51:26.125573+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "ResNet50_400x_finetune_seed123",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "400x",
+    "mode": "finetune",
+    "model_name": "ResNet50",
+    "results": {
+      "best_epoch": 9,
+      "best_val_macro_f1": 0.948205,
+      "early_stopped": true,
+      "stopped_epoch": 16,
+      "train_time_sec": 645.65
+    },
+    "seed": 123
+  },
+  "ResNet50_400x_finetune_seed42": {
+    "dataset": {
+      "class_weights": [
+        1.770677,
+        0.696746
+      ],
+      "n_test_held_out": 101,
+      "n_train": 471,
+      "n_val": 101,
+      "split_file": "outputs/dataset_audit/splits_400x.csv",
+      "split_file_md5": "28e112ff69c61ac6e506c840321ae720"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T11:44:43.410904+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "ResNet50_400x_finetune_seed42",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "400x",
+    "mode": "finetune",
+    "model_name": "ResNet50",
+    "results": {
+      "best_epoch": 11,
+      "best_val_macro_f1": 0.928873,
+      "early_stopped": true,
+      "stopped_epoch": 18,
+      "train_time_sec": 730.93
+    },
+    "seed": 42
+  },
+  "ResNet50_400x_finetune_seed456": {
+    "dataset": {
+      "class_weights": [
+        1.770677,
+        0.696746
+      ],
+      "n_test_held_out": 101,
+      "n_train": 471,
+      "n_val": 101,
+      "split_file": "outputs/dataset_audit/splits_400x.csv",
+      "split_file_md5": "28e112ff69c61ac6e506c840321ae720"
+    },
+    "environment": {
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "device_name": "Tesla T4",
+      "python_version": "3.13.18",
+      "timestamp_utc": "2026-12-12T13:00:57.681078+00:00",
+      "torch_version": "2.14.1+cu130",
+      "torchvision_version": "0.29.1+cu130"
+    },
+    "exp_name": "ResNet50_400x_finetune_seed456",
+    "hyperparameters": {
+      "amp_enabled": true,
+      "batch_size": 16,
+      "epochs": 30,
+      "loss": "CrossEntropyLoss",
+      "lr": 0.0001,
+      "optimizer": "AdamW",
+      "patience": 7,
+      "weight_decay": 0.0001
+    },
+    "magnification": "400x",
+    "mode": "finetune",
+    "model_name": "ResNet50",
+    "results": {
+      "best_epoch": 7,
+      "best_val_macro_f1": 0.941286,
+      "early_stopped": true,
+      "stopped_epoch": 14,
+      "train_time_sec": 568.52
+    },
+    "seed": 456
+  }
+}
