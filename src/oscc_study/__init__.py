@@ -1,1 +1,2 @@
-"""Reusable data and training utilities for the OSCC magnification study."""
+# Package docstring for the reusable OSCC magnification study utilities.
+"""Reusable dataset auditing, training, and evaluation utilities for OSCC."""

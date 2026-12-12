@@ -1,56 +1,52 @@
-"""Model construction and reproducible OSCC training experiment utilities."""
+"""Model factory, deterministic seeding, and OSCC training experiment runner."""
 
 import copy
+from datetime import datetime, timezone
+from hashlib import md5
+import json
+import os
+from pathlib import Path
 import random
+import sys
 import time
-from typing import Dict, List, Tuple
+from typing import Dict, List
 
 import numpy as np
 import pandas as pd
-import torch
 from sklearn.metrics import accuracy_score, f1_score
+import torch
 from torch import nn
+import torchvision
 from torchvision import models
 
-from oscc_study.data_pipeline import get_loaders_and_weights
-from oscc_study.paths import METRICS_DIR, MODELS_DIR
+from oscc_study.data_pipeline import get_train_val_loaders_and_weights
+from oscc_study.paths import AUDIT_DIR, EXPERIMENTS, METRICS_DIR, MODELS_DIR
+
+# Default consolidated JSON file storing per-run reproducibility metadata.
+METADATA_FILENAME = "training_metadata.json"
 
 
+# Configure deterministic random seeds across Python, NumPy, PyTorch, and CUDA.
 def set_seed(seed: int = 42) -> None:
-    """Set Python, NumPy, and PyTorch random seeds.
-
-    Args:
-        seed: Seed value used by the random number generators.
-
-    Returns:
-        None.
-    """
+    """Set deterministic RNG seeds and cuDNN flags for reproducible training."""
+    os.environ["PYTHONHASHSEED"] = str(seed)
+    os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
     torch.cuda.manual_seed_all(seed)
     torch.backends.cudnn.deterministic = True
     torch.backends.cudnn.benchmark = False
+    torch.use_deterministic_algorithms(True, warn_only=True)
 
 
+# Build a pretrained ResNet50 or EfficientNetB0 classifier with a 2-class head.
 def build_model(
     model_name: str,
     num_classes: int = 2,
     freeze_backbone: bool = False,
 ) -> nn.Module:
-    """Build a pretrained classifier with a task-specific output layer.
-
-    Args:
-        model_name: Supported architecture name.
-        num_classes: Number of output classes.
-        freeze_backbone: Whether to freeze pretrained feature parameters.
-
-    Returns:
-        Configured ResNet50 or EfficientNetB0 model.
-
-    Raises:
-        ValueError: If ``model_name`` is not supported.
-    """
+    """Instantiate a pretrained CNN backbone and replace its classification head."""
     if model_name == "ResNet50":
         weights = models.ResNet50_Weights.IMAGENET1K_V2
         model = models.resnet50(weights=weights)
@@ -73,6 +69,24 @@ def build_model(
     return model
 
 
+# Update the consolidated training_metadata.json file with one completed run entry.
+def _save_run_metadata(
+    metadata_path: Path,
+    experiment_name: str,
+    entry: Dict[str, object],
+) -> None:
+    """Merge a completed run's metadata entry into training_metadata.json."""
+    existing: Dict[str, object] = {}
+    if metadata_path.exists():
+        existing = json.loads(metadata_path.read_text(encoding="utf-8"))
+    existing[experiment_name] = entry
+    metadata_path.write_text(
+        json.dumps(existing, indent=2, sort_keys=True),
+        encoding="utf-8",
+    )
+
+
+# Train one model configuration and save its best checkpoint, history, and metadata.
 def train_experiment(
     model_name: str,
     magnification: str,
@@ -84,57 +98,45 @@ def train_experiment(
     patience: int = 7,
     batch_size: int = 16,
 ) -> None:
-    """Train one model configuration and save its best checkpoint and history.
-
-    Args:
-        model_name: Architecture name passed to :func:`build_model`.
-        magnification: Magnification split used for training and validation.
-        seed: Random seed for reproducibility.
-        freeze_backbone: Whether to train only the classification head.
-        epochs: Maximum number of training epochs.
-        lr: AdamW learning rate.
-        weight_decay: AdamW weight decay.
-        patience: Early-stopping patience based on validation macro F1.
-        batch_size: Number of images per batch.
-
-    Returns:
-        None.
-    """
+    """Run one reproducible training experiment selected by validation macro-F1."""
     set_seed(seed)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     use_amp = device.type == "cuda"
 
+    # Resolve output paths for the checkpoint, history CSV, and metadata JSON.
     mode_tag = "frozen" if freeze_backbone else "finetune"
-    experiment_name = (
-        f"{model_name}_{magnification}_{mode_tag}_seed{seed}"
-    )
+    experiment_name = f"{model_name}_{magnification}_{mode_tag}_seed{seed}"
     best_model_path = MODELS_DIR / f"{experiment_name}_best.pth"
     history_csv_path = METRICS_DIR / f"{experiment_name}_history.csv"
+    metadata_json_path = METRICS_DIR / METADATA_FILENAME
     MODELS_DIR.mkdir(parents=True, exist_ok=True)
     METRICS_DIR.mkdir(parents=True, exist_ok=True)
 
+    # Skip runs whose checkpoint and training history were already saved.
     if best_model_path.exists() and history_csv_path.exists():
-        print(f"[Skip] {experiment_name} already exists in Drive.")
+        print(f"[Skip] {experiment_name} already exists.")
         return
 
     print(f"\n{'=' * 65}")
-    print(
-        f"Training: {experiment_name} | Device: {device} | AMP: {use_amp}"
-    )
+    print(f"Training: {experiment_name} | Device: {device} | AMP: {use_amp}")
     print(f"{'=' * 65}")
 
-    train_loader, val_loader, _, class_weights = get_loaders_and_weights(
-        mag=magnification,
-        batch_size=batch_size,
-        seed=seed,
+    # Load strictly train and validation splits (held-out test is never loaded here).
+    train_loader, val_loader, class_weights, split_counts = (
+        get_train_val_loaders_and_weights(
+            mag=magnification,
+            batch_size=batch_size,
+            seed=seed,
+        )
     )
+
+    # Build model, weighted cross-entropy loss, optimizer, and optional CUDA scaler.
     model = build_model(
         model_name,
         num_classes=2,
         freeze_backbone=freeze_backbone,
     ).to(device)
     criterion = nn.CrossEntropyLoss(weight=class_weights.to(device))
-
     trainable_parameters = [
         parameter for parameter in model.parameters() if parameter.requires_grad
     ]
@@ -143,45 +145,61 @@ def train_experiment(
         lr=lr,
         weight_decay=weight_decay,
     )
-    scaler = torch.amp.GradScaler("cuda", enabled=use_amp)
+    scaler = torch.amp.GradScaler("cuda") if use_amp else None
 
+    # Initialize early stopping trackers and per-epoch history buffer.
     best_val_f1 = -1.0
     best_epoch = 0
+    stopped_epoch = 0
+    early_stopped = False
     epochs_no_improve = 0
     history: List[Dict[str, object]] = []
     start_time = time.time()
 
+    # Execute epoch loop with validation macro-F1 checkpointing and early stopping.
     for epoch in range(1, epochs + 1):
+        stopped_epoch = epoch
         model.train()
+
+        # Keep BatchNorm running statistics frozen during frozen-backbone ablation.
+        if freeze_backbone:
+            for module in model.modules():
+                if isinstance(module, nn.BatchNorm2d):
+                    module.eval()
+
         train_loss = 0.0
         train_predictions: List[int] = []
         train_targets: List[int] = []
 
+        # Iterate over augmented training mini-batches and update model weights.
         for images, labels in train_loader:
             images = images.to(device, non_blocking=True)
             labels = labels.to(device, non_blocking=True)
             optimizer.zero_grad()
 
-            with torch.amp.autocast("cuda", enabled=use_amp):
+            with torch.amp.autocast(device_type=device.type, enabled=use_amp):
                 outputs = model(images)
                 loss = criterion(outputs, labels)
 
-            scaler.scale(loss).backward()
-            scaler.step(optimizer)
-            scaler.update()
+            if scaler is not None:
+                scaler.scale(loss).backward()
+                scaler.step(optimizer)
+                scaler.update()
+            else:
+                loss.backward()
+                optimizer.step()
 
             train_loss += loss.item() * images.size(0)
             train_predictions.extend(torch.argmax(outputs, dim=1).cpu().numpy())
             train_targets.extend(labels.cpu().numpy())
 
         train_loss /= len(train_loader.dataset)
-        train_accuracy = accuracy_score(train_targets, train_predictions)
-        train_f1 = f1_score(
-            train_targets,
-            train_predictions,
-            average="macro",
+        train_accuracy = float(accuracy_score(train_targets, train_predictions))
+        train_f1 = float(
+            f1_score(train_targets, train_predictions, average="macro")
         )
 
+        # Evaluate current epoch weights on the deterministic validation split.
         model.eval()
         val_loss = 0.0
         val_predictions: List[int] = []
@@ -190,7 +208,10 @@ def train_experiment(
             for images, labels in val_loader:
                 images = images.to(device, non_blocking=True)
                 labels = labels.to(device, non_blocking=True)
-                with torch.amp.autocast("cuda", enabled=use_amp):
+                with torch.amp.autocast(
+                    device_type=device.type,
+                    enabled=use_amp,
+                ):
                     outputs = model(images)
                     loss = criterion(outputs, labels)
 
@@ -201,9 +222,10 @@ def train_experiment(
                 val_targets.extend(labels.cpu().numpy())
 
         val_loss /= len(val_loader.dataset)
-        val_accuracy = accuracy_score(val_targets, val_predictions)
-        val_f1 = f1_score(val_targets, val_predictions, average="macro")
+        val_accuracy = float(accuracy_score(val_targets, val_predictions))
+        val_f1 = float(f1_score(val_targets, val_predictions, average="macro"))
 
+        # Record epoch metrics for training-curve analysis.
         history.append(
             {
                 "epoch": epoch,
@@ -216,17 +238,18 @@ def train_experiment(
             }
         )
 
+        # Save weights using pure Python primitives for weights_only=True safety.
         if val_f1 > best_val_f1:
-            best_val_f1 = val_f1
-            best_epoch = epoch
+            best_val_f1 = float(val_f1)
+            best_epoch = int(epoch)
             epochs_no_improve = 0
             torch.save(
                 {
                     "exp_name": experiment_name,
                     "model_name": model_name,
                     "magnification": magnification,
-                    "freeze_backbone": freeze_backbone,
-                    "seed": seed,
+                    "freeze_backbone": bool(freeze_backbone),
+                    "seed": int(seed),
                     "best_epoch": best_epoch,
                     "best_val_f1": best_val_f1,
                     "model_state_dict": copy.deepcopy(model.state_dict()),
@@ -245,82 +268,119 @@ def train_experiment(
             f"F1: {val_f1:.4f} | {status}"
         )
 
+        # Stop early when validation macro-F1 fails to improve for `patience` epochs.
         if epochs_no_improve >= patience:
+            early_stopped = True
             print(
                 f"Early stopping at epoch {epoch} "
                 f"(Best epoch: {best_epoch}, Val F1: {best_val_f1:.4f})"
             )
             break
 
-    elapsed = time.time() - start_time
+    # Save training history CSV and append structured reproducibility metadata.
+    elapsed = round(time.time() - start_time, 2)
     history_dataframe = pd.DataFrame(history)
-    history_dataframe["train_time_sec"] = round(elapsed, 2)
+    history_dataframe["train_time_sec"] = elapsed
     history_dataframe.to_csv(history_csv_path, index=False, encoding="utf-8")
+
+    split_path = AUDIT_DIR / f"splits_{magnification}.csv"
+    metadata_entry: Dict[str, object] = {
+        "exp_name": experiment_name,
+        "model_name": model_name,
+        "magnification": magnification,
+        "mode": mode_tag,
+        "seed": int(seed),
+        "hyperparameters": {
+            "epochs": int(epochs),
+            "batch_size": int(batch_size),
+            "lr": float(lr),
+            "weight_decay": float(weight_decay),
+            "patience": int(patience),
+            "optimizer": "AdamW",
+            "loss": "CrossEntropyLoss",
+            "amp_enabled": bool(use_amp),
+        },
+        "dataset": {
+            "split_file": f"outputs/dataset_audit/splits_{magnification}.csv",
+            "split_file_md5": md5(split_path.read_bytes()).hexdigest(),
+            "n_train": int(split_counts["train"]),
+            "n_val": int(split_counts["val"]),
+            "n_test_held_out": int(split_counts["test"]),
+            "class_weights": [round(float(w), 6) for w in class_weights.tolist()],
+        },
+        "results": {
+            "best_epoch": int(best_epoch),
+            "stopped_epoch": int(stopped_epoch),
+            "early_stopped": bool(early_stopped),
+            "best_val_macro_f1": round(float(best_val_f1), 6),
+            "train_time_sec": float(elapsed),
+        },
+        "environment": {
+            "python_version": sys.version.split()[0],
+            "torch_version": torch.__version__,
+            "torchvision_version": torchvision.__version__,
+            "cuda_available": bool(torch.cuda.is_available()),
+            "cuda_version": torch.version.cuda,
+            "device_name": (
+                torch.cuda.get_device_name(0)
+                if torch.cuda.is_available()
+                else "cpu"
+            ),
+            "timestamp_utc": datetime.now(timezone.utc).isoformat(),
+        },
+    }
+    _save_run_metadata(metadata_json_path, experiment_name, metadata_entry)
     print(f"Finished {experiment_name} in {elapsed:.1f}s.")
 
 
+# Orchestrate primary seed=42 runs, frozen-backbone ablations, and extra seeds.
 def run_experiments(run_extra_seeds: bool = True) -> None:
-    """Run the primary, frozen-backbone, and optional additional-seed studies.
-
-    Args:
-        run_extra_seeds: Whether to run experiments for seeds 123 and 456.
-
-    Returns:
-        None.
-    """
-    primary_experiments: List[Tuple[str, str, int, bool]] = [
-        ("ResNet50", "100x", 42, False),
-        ("ResNet50", "400x", 42, False),
-        ("EfficientNetB0", "100x", 42, False),
-        ("EfficientNetB0", "400x", 42, False),
+    """Execute all configured experiments from the shared EXPERIMENTS schedule."""
+    primary_experiments = [
+        exp for exp in EXPERIMENTS if exp[2] == "finetune" and exp[3] == 42
     ]
-    frozen_ablation_experiments: List[Tuple[str, str, int, bool]] = [
-        ("ResNet50", "100x", 42, True),
-        ("EfficientNetB0", "100x", 42, True),
+    frozen_ablation_experiments = [
+        exp for exp in EXPERIMENTS if exp[2] == "frozen"
     ]
     extra_seed_experiments = [
-        (model_name, magnification, seed, False)
-        for seed in [123, 456]
-        for model_name in ["ResNet50", "EfficientNetB0"]
-        for magnification in ["100x", "400x"]
+        exp for exp in EXPERIMENTS if exp[2] == "finetune" and exp[3] != 42
     ]
 
+    # Phase 1: Four primary full fine-tuning conditions at seed=42.
     print("Phase 1: Running four primary full fine-tuning experiments (seed=42).")
-    for model_name, magnification, seed, freeze_backbone in primary_experiments:
+    for model_name, magnification, _, seed in primary_experiments:
         train_experiment(
             model_name,
             magnification,
             seed=seed,
-            freeze_backbone=freeze_backbone,
+            freeze_backbone=False,
         )
 
+    # Phase 2: Two frozen-backbone ablation runs at 100x (seed=42).
     print(
         "\nPhase 2: Running frozen-backbone ablation experiments at 100x "
         "(seed=42)."
     )
-    for model_name, magnification, seed, freeze_backbone in (
-        frozen_ablation_experiments
-    ):
+    for model_name, magnification, _, seed in frozen_ablation_experiments:
         train_experiment(
             model_name,
             magnification,
             seed=seed,
-            freeze_backbone=freeze_backbone,
+            freeze_backbone=True,
         )
 
+    # Phase 3: Eight multi-seed replications (seeds 123 and 456).
     if run_extra_seeds:
         print("\nPhase 3: Running additional experiments (seeds 123 and 456).")
-        for model_name, magnification, seed, freeze_backbone in (
-            extra_seed_experiments
-        ):
+        for model_name, magnification, _, seed in extra_seed_experiments:
             train_experiment(
                 model_name,
                 magnification,
                 seed=seed,
-                freeze_backbone=freeze_backbone,
+                freeze_backbone=False,
             )
 
     print(
-        "All experiments completed. Best models and training histories "
-        "were saved to Drive."
+        "All experiments completed. Best checkpoints, training histories, "
+        "and training_metadata.json were saved."
     )
